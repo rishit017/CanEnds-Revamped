@@ -1,0 +1,8 @@
+node_modules/
+dist/
+audit/pages/
+audit/*.jpg
+audit/qa/
+*.log
+__pycache__/
+

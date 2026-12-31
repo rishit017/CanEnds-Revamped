@@ -1,0 +1,46 @@
+easy-2-c901 – no linked sheet
+easy-2-f313 – no linked sheet
+easy-3-m812 – no linked sheet
+easy-4-211 – no linked sheet
+easy-4-401s – The photo label says aluminium. The specification page lists Tinplate and TFS. Confirm the material before ordering.
+easy-5-209 – no linked sheet
+easy-5-404 – no linked sheet
+easy-5-603 – no linked sheet
+easy-6-211 – no linked sheet
+easy-6-401 – no linked sheet
+peel-1-211 – no linked sheet
+peel-1-307 – no linked sheet
+peel-1-401rp – no linked sheet
+peel-1-502 – no linked sheet
+peel-1-603 – no linked sheet
+peel-1-709 – no linked sheet
+beverage-1-202w – The linked specification omits the letter suffix. Confirm the exact variant with Can Ends.
+beverage-1-206n – The linked specification omits the letter suffix. Confirm the exact variant with Can Ends.
+beverage-1-209evap – no linked sheet
+beverage-1-211 – no linked sheet
+beverage-1-300evap – no linked sheet
+beverage-1-307 – no linked sheet
+beverage-2-202w – The linked specification omits the letter suffix. Confirm the exact variant with Can Ends.
+beverage-2-206w – no linked sheet
+beverage-2-307 – no linked sheet
+lever-1-202 – no linked sheet
+lever-1-211 – no linked sheet
+lever-1-300 – no linked sheet
+lever-1-307 – no linked sheet
+lever-1-404 – no linked sheet
+lever-1-509 – no linked sheet
+lever-1-700 – no linked sheet
+sanitary-1-305 – The size list gives 80.5mm and the linked sheet says 80mm. Please confirm the nominal size before ordering.
+sanitary-1-404 – no linked sheet
+sanitary-1-502 – no linked sheet
+sanitary-1-509 – no linked sheet
+sanitary-1-700 – no linked sheet
+sanitary-1-709 – no linked sheet
+drink-1 – Check the original units, capacities and inch tolerances with Can Ends before use. Values are shown as published.
+drink-2 – Check the original units, capacities and inch tolerances with Can Ends before use. Values are shown as published.
+drink-3 – Check the original units, capacities and inch tolerances with Can Ends before use. Values are shown as published.
+drink-4 – Check the original units, capacities and inch tolerances with Can Ends before use. Values are shown as published.
+opening-5 – The source does not specify units for every field. Confirm these with Can Ends.
+opening-6 – The source does not specify units for every field. Confirm these with Can Ends.
+opening-7 – The source does not specify units for every field. Confirm these with Can Ends.
+opening-8 – The source does not specify units for every field. Confirm these with Can Ends.

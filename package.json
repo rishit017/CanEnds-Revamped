@@ -1,0 +1,39 @@
+{
+  "name": "can-ends-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node tools/test.mjs",
+    "test:catalogue": "node tools/links.mjs",
+    "test:touch": "node tools/touch.mjs",
+    "test:timing": "node tools/performance.mjs",
+    "test:motion": "node tools/inspect.mjs && node tools/reverse.mjs",
+    "proof": "node tools/proof.mjs",
+    "stills": "node tools/poster.mjs && node tools/range.mjs",
+    "format": "prettier --write src/*.tsx src/products.ts src/*.css src/film/*.ts tools/*.mjs index.html proof.html tsconfig.json"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter-tight": "^6.0.2",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.2",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,177 @@
+import * as T from 'three'
+import { lightStudio, surfaces } from './studio'
+import { assembly, halfHeight } from './can'
+import { ease, mix, shot, stacked } from './track'
+import { families } from '../products'
+import { displayModel } from './range'
+
+const axis = new T.Vector3(0, 1, 0)
+const upside = new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 0, 1), Math.PI)
+const rotation = (x: number, y: number, z: number) =>
+  new T.Quaternion().setFromEuler(new T.Euler(x, y, z, 'ZXY'))
+function disposeGroup(g: T.Group) {
+  g.traverse((child) => {
+    if (child instanceof T.Mesh) child.geometry.dispose()
+  })
+  g.removeFromParent()
+}
+
+export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement) {
+  const gl = new T.WebGLRenderer({
+    canvas,
+    antialias: true,
+    alpha: true,
+    powerPreference: 'high-performance',
+  })
+  const scene = new T.Scene()
+  const camera = new T.PerspectiveCamera(24, 1, 0.3, 100)
+  const m = surfaces()
+  const pieces = assembly(m)
+  const cache = new Map<number, T.Group>()
+  lightStudio(gl, scene)
+  scene.add(...pieces)
+  const context = behind.getContext('2d', { alpha: true })!
+  let ratio = 1,
+    portrait = false,
+    w = 0,
+    h = 0
+  function size() {
+    w = canvas.clientWidth
+    h = canvas.clientHeight
+    if (!w || !h) return
+    ratio = w / h
+    portrait = stacked(w, h)
+    camera.aspect = ratio
+    camera.updateProjectionMatrix()
+    // Extra coverage for metal edges. Bound the backing store on ultra-wide screens.
+    gl.setPixelRatio(Math.min(Math.max(1.45, devicePixelRatio), 2, Math.sqrt(3100000 / (w * h))))
+    gl.setSize(w, h, false)
+    behind.width = Math.round(w * 0.52)
+    behind.height = Math.round(h * 0.52)
+  }
+  function paint(t: number) {
+    if (!w || !h) return
+    const { pitch, yaw, roll, spread, distance, y, offset, weights, exit } = shot(t)
+    const max = Math.max(...weights)
+    const plane = 2 * Math.tan(Math.PI / 15)
+    const height = distance * plane
+    const width = height * ratio
+    const turn = rotation(pitch, yaw, roll * (portrait ? 0.69 : 1))
+    const alpha = 1 - exit
+    const heroScale = portrait ? Math.min(0.875, ratio * 1.84) : 1.088
+    const openScale = portrait ? Math.min(0.815, ratio * 1.18) : Math.min(1.04, ratio * 0.84)
+    const baseScale = mix(heroScale, openScale, spread) * (1 - 0.34 * max)
+    const start = ease(0.05, 0.99, t)
+    camera.position.z = distance
+    const originX = width * ((portrait ? 0 : offset * 0.122) + exit * (portrait ? 1.44 : 1.15))
+    const originY =
+      height *
+      (portrait ? mix(-0.073, 0.049, start) - 0.066 * spread - 0.122 * ease(17, 18, t) + 0.14 * max : y)
+    const focusX = portrait ? 0 : 0.234 * width
+    const focusY = portrait ? 0.158 * height : -0.018 * height
+    const originZ = -max * 4.2 - exit * 5
+    const selected = weights.indexOf(max)
+    pieces.forEach((piece, i) => {
+      piece.visible = alpha > 0
+      if (!piece.visible) return
+      const a = weights[i],
+        side = i === 1 ? -1 : 1
+      const pos = axis
+        .clone()
+        .applyQuaternion(turn)
+        .multiplyScalar((1 - i) * (halfHeight + 1.22 * spread) * baseScale)
+      pos.add(new T.Vector3(originX, originY, originZ))
+      const baseRot = turn.clone()
+      if (i === 2) baseRot.multiply(upside)
+      const depth = i === 1 ? 2.85 : 3.8
+      const perspective = 1 - depth / distance
+      const arc = 4 * a * (1 - a)
+      piece.position.set(
+        mix(pos.x, side * focusX * perspective, a) + arc * side * (portrait ? 0.09 : 0.53),
+        mix(pos.y, focusY * perspective, a) + arc * (i === 2 ? -0.26 : 0.26),
+        mix(pos.z, depth, a) + 0.6 * arc,
+      )
+      const show = rotation(i === 1 ? 0.36 : 1.04, i === 0 ? -0.65 : 0.34, i === 1 ? 0.26 : -0.24)
+      piece.quaternion.copy(baseRot).slerp(show, a)
+      const target = (i === 1 ? 0.205 : 0.296) * height * perspective
+      const fit = portrait ? Math.min(0.565, ratio * 1.18) : Math.min(1, ratio * 0.69)
+      piece.scale.setScalar(mix(baseScale, target * fit, a))
+    })
+    for (const [i, model] of cache) {
+      model.visible = false
+      if (Math.abs(t - i) > 1.95) {
+        disposeGroup(model)
+        cache.delete(i)
+      }
+    }
+    // A half resolution back plate is needed only during selective focus.
+    const blur = ease(0.57, 0.98, max)
+    if (blur > 0 && alpha > 0) {
+      pieces[selected].visible = false
+      gl.render(scene, camera)
+      context.clearRect(0, 0, behind.width, behind.height)
+      context.drawImage(canvas, 0, 0, behind.width, behind.height)
+      behind.style.filter = 'blur(' + blur * 6 + 'px)'
+      behind.style.opacity = String((1 - 0.59 * blur) * alpha)
+      pieces.forEach((p, i) => (p.visible = i === selected))
+    } else behind.style.opacity = '0'
+
+    // Build only the current and adjacent exhibits, never a stack of alternative ends.
+    for (let i = 6; i <= 16; i++) {
+      const d = t - i
+      if (Math.abs(d) > 1.12) continue
+      if (!cache.has(i)) {
+        const obj = displayModel(m, families[i - 6].id)
+        cache.set(i, obj)
+        scene.add(obj)
+      }
+      const obj = cache.get(i)!
+      obj.visible = Math.abs(d) < 0.9
+      if (!obj.visible) continue
+      const away = ease(0.19, 0.85, Math.abs(d))
+      const side = i % 2 ? 1 : -1
+      const lid = i < 12
+      const sign = Math.sign(d)
+      const z = 2.65 - away * 6
+      const scale = 1 - z / distance
+      const centre = portrait ? 0 : 0.239 * side
+      // The products share the screen at the midpoint, then clear the copy column.
+      const travel = portrait
+        ? 0.66 * away + ease(0.5, 0.74, Math.abs(d)) * 0.74
+        : 0.08 * away + ease(0.47, 0.74, Math.abs(d)) * 0.63
+      obj.position.set(
+        (centre + travel * side) * width * scale,
+        ((portrait ? 0.158 : -0.023) +
+          sign * away * (portrait ? 0.045 : 0.189) +
+          0.016 * Math.sin(away * Math.PI)) *
+          height *
+          scale,
+        z,
+      )
+      const factor = portrait
+        ? Math.min(i === 16 ? 0.48 : 0.565, ratio * 1.17)
+        : Math.min(i === 16 ? 0.92 : 1, ratio * 0.68)
+      obj.scale.setScalar(
+        height * scale * (lid ? 0.295 : 0.191) * factor * (1 - (portrait ? 0.69 : 0.47) * away),
+      )
+      obj.rotation.set(
+        (lid ? 1.02 : 0.46) + 0.14 * Math.sin(i) + sign * away * 0.94,
+        (lid ? -0.48 : 0.23) * side + sign * away * 1.77 + d * 0.19,
+        side * (-0.24 + sign * away * 0.56) + d * 0.064,
+        'ZXY',
+      )
+    }
+    gl.render(scene, camera)
+  }
+  size()
+  return {
+    paint,
+    size,
+    dispose() {
+      cache.forEach(disposeGroup)
+      pieces.forEach(disposeGroup)
+      Object.values(m).forEach((mat) => mat.dispose())
+      gl.dispose()
+    },
+  }
+}

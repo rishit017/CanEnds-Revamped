@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f3f4f5" />
+    <meta
+      name="description"
+      content="Explore Can Ends Group metal packaging, can bodies, lids, tinplate and TFS. Find product drawings, specifications and inquiry contacts."
+    />
+    <link rel="icon" href="/assets/favicon.png" />
+    <script>
+      if (location.pathname === '/') {
+        const preload = document.createElement('link')
+        preload.rel = 'preload'
+        preload.as = 'image'
+        preload.href = matchMedia('(max-aspect-ratio:104/100)').matches ? '/mobile.webp' : '/hero.webp'
+        document.head.append(preload)
+      }
+    </script>
+    <title>Can Ends Group — Freshness Sealed</title>
+  </head>
+  <body style="margin: 0">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

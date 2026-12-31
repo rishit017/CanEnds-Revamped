@@ -1,0 +1,4860 @@
+[
+  {
+    "id": "easy-1-200",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "200",
+    "size": "50mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-200.webp",
+    "source": "https://www.canends.com/eoe200.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 200 (50mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "58.80 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.95 ± 0.10 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.3 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.30 ± 0.10 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "50 - 80"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 200 (50mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "58.80 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.95 ± 0.10 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.3 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.30 ± 0.10 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "50 - 80"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-202",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "202",
+    "size": "52mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-202.webp",
+    "source": "https://www.canends.com/eoe202.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 202(52mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "61.39 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.15 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.0 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.10 ± 0.10 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 202(52mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "61.39 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.15 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.0 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.10 ± 0.10 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-209",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "209",
+    "size": "63mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-209.webp",
+    "source": "https://www.canends.com/eoe209.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 209 (63mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "72.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.0 ± 0.10 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.4 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.50 ± 0.10 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 209 (63mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "72.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.0 ± 0.10 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.4 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.50 ± 0.10 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-211",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "211",
+    "size": "65mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-211.webp",
+    "source": "https://www.canends.com/eoe211.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 211 (65mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "74.95 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.15 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.80 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 211 (65mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "74.95 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.15 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.80 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-214",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "214",
+    "size": "70mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-214.webp",
+    "source": "https://www.canends.com/eoe214.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 214 (70mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "79.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.95 ± 0.15 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.8 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.9 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 214 (70mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "79.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.95 ± 0.15 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.8 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.9 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-300",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "300",
+    "size": "73mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-300.webp",
+    "source": "https://www.canends.com/eoe300.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 300 (73mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "82.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.95 ± 0.10 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.2 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.10 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 300 (73mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "82.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.95 ± 0.10 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.2 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.10 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-305",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "305",
+    "size": "80mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-305.webp",
+    "source": "https://www.canends.com/eoe305.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 305 (80mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "90.28 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.80 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 305 (80mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "90.28 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.80 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-307",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "307",
+    "size": "83mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-307.webp",
+    "source": "https://www.canends.com/eoe307.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 307 (83mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "93.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.70 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 307 (83mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "93.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.70 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-315",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "315",
+    "size": "96mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-315.webp",
+    "source": "https://www.canends.com/eoe315.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 315 (96mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "105.50 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.80 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.70 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 315 (96mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "105.50 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.80 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.70 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-401",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "401",
+    "size": "99mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-401.webp",
+    "source": "https://www.canends.com/eoe401.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 401 (99mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "108.95 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.70 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 401 (99mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "108.95 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.70 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-403",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "403",
+    "size": "103mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-403.webp",
+    "source": "https://www.canends.com/eoe403.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 403 (103mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "112.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.05 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.20 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "Φ102.4 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "70 - 140"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 403 (103mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "112.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.05 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.20 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "Φ102.4 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "70 - 140"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-404",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "404",
+    "size": "105mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-404.webp",
+    "source": "https://www.canends.com/eoe404.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 404 (105mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "115.25 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.10 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "5.00 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.80 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "70 - 130"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 404 (105mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "115.25 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.10 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "5.00 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.80 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "70 - 130"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-502",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "502",
+    "size": "127mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-502.webp",
+    "source": "https://www.canends.com/eoe502.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 502 (127mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "136.70 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.10 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "5.00 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "4.00 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "70 - 130"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 502 (127mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "136.70 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.10 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "5.00 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "4.00 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "70 - 130"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-1-603",
+    "family": "easy",
+    "type": "Round full aperture",
+    "model": "603",
+    "size": "153mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-1-603.webp",
+    "source": "https://www.canends.com/eoe603.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 603 (153mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "163.64 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "5.35 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "4.00 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 40"
+          ],
+          [
+            "Pull Force",
+            "70 - 130"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 603 (153mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "163.64 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "5.35 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "4.00 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 40"
+          ],
+          [
+            "Pull Force",
+            "70 - 130"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-2-c901",
+    "family": "easy",
+    "type": "Rectangle full aperture",
+    "model": "C901",
+    "size": "147X80mm",
+    "material": "Tinplate (photo label)",
+    "photo": "/assets/easy-2-c901.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "easy-2-f304",
+    "family": "easy",
+    "type": "Rectangle full aperture",
+    "model": "F304",
+    "size": "97X51mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-2-f304.webp",
+    "source": "https://www.canends.com/eoeF304.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - F304 (97x51mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "106.5 ± 0.2 mm"
+          ],
+          [
+            "Curl Height",
+            "1.93 ± 0.15 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "60.60 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.90 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "60 - 100"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - F304 (97x51mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "106.5 ± 0.2 mm"
+          ],
+          [
+            "Curl Height",
+            "1.93 ± 0.15 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "60.60 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.90 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "60 - 100"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-2-f311",
+    "family": "easy",
+    "type": "Rectangle full aperture",
+    "model": "F311",
+    "size": "104X60mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-2-f311.webp",
+    "source": "https://www.canends.com/eoeF311.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - F311 (104x60mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "113.46 ± 0.2 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "69.46 ± 0.2 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.25 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "60 - 100"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - F311 (104x60mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "113.46 ± 0.2 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "69.46 ± 0.2 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.25 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "60 - 100"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-2-f313",
+    "family": "easy",
+    "type": "Rectangle full aperture",
+    "model": "F313",
+    "size": "104X110mm",
+    "material": "Tinplate (photo label)",
+    "photo": "/assets/easy-2-f313.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "easy-2-f316",
+    "family": "easy",
+    "type": "Rectangle full aperture",
+    "model": "F316",
+    "size": "105x76mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-2-f316.webp",
+    "source": "https://www.canends.com/eoeF316.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - F316",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "114.50 ± 0.25 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "85.50 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.30 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - F316",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "114.50 ± 0.25 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "85.50 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.30 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-3-m812",
+    "family": "easy",
+    "type": "Oval full aperture",
+    "model": "M812",
+    "size": "120x85mm",
+    "material": "Tinplate (photo label)",
+    "photo": "/assets/easy-3-m812.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "easy-3-t501-2",
+    "family": "easy",
+    "type": "Oval full aperture",
+    "model": "T501-2",
+    "size": "145X71mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-3-t501-2.webp",
+    "source": "https://www.canends.com/eoeT501-2.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - T501-2",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "155.50 ± 0.25 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "80.85 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.10 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "60 - 100"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - T501-2",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "155.50 ± 0.25 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "80.85 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.10 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "60 - 100"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-3-t601-2",
+    "family": "easy",
+    "type": "Oval full aperture",
+    "model": "T601-2",
+    "size": "160X107mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-3-t601-2.webp",
+    "source": "https://www.canends.com/eoeT601-2.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - T601-2",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "169.80 ± 0.25 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "116.85 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "2.90 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "70 - 115"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - T601-2",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "169.80 ± 0.25 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "116.85 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "2.90 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "70 - 115"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-3-t604",
+    "family": "easy",
+    "type": "Oval full aperture",
+    "model": "T604",
+    "size": "125X83mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-3-t604.webp",
+    "source": "https://www.canends.com/eoeT604.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - T604",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "135.62 ± 0.25 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "92.82 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.00 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 100"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - T604",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia (I)",
+            "135.62 ± 0.25 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.25 mm"
+          ],
+          [
+            "Outside Dia (II)",
+            "92.82 ± 0.25 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.00 ± 0.20 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 100"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-4-211",
+    "family": "easy",
+    "type": "Pour aperture",
+    "model": "211",
+    "size": "65mm",
+    "material": "Tinplate (photo label)",
+    "photo": "/assets/easy-4-211.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "easy-4-300s",
+    "family": "easy",
+    "type": "Pour aperture",
+    "model": "300S",
+    "size": "73mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-4-300s.webp",
+    "source": "https://www.canends.com/eoe300S.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 300S (73mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "82.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.95 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.20 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.10 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 300S (73mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "82.20 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.95 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.20 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.10 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 30"
+          ],
+          [
+            "Pull Force",
+            "45 - 80"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-4-401s",
+    "family": "easy",
+    "type": "Pour aperture",
+    "model": "401S",
+    "size": "99mm",
+    "material": "Tinplate / TFS",
+    "photo": "/assets/easy-4-401s.webp",
+    "source": "https://www.canends.com/eoe401S.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Tinplate Easy Open Ends - 401S (99mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "108.95 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.70 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      },
+      {
+        "title": "TFS Easy Open Ends - 401S (99mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "108.95 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.75 ± 0.15 mm"
+          ],
+          [
+            "Panel Depth",
+            "3.70 ± 0.15 mm"
+          ],
+          [
+            "Pop Force",
+            "20 - 35"
+          ],
+          [
+            "Pull Force",
+            "60 - 95"
+          ]
+        ]
+      }
+    ],
+    "note": "The photo label says aluminium. The specification page lists Tinplate and TFS. Confirm the material before ordering."
+  },
+  {
+    "id": "easy-5-113",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "113",
+    "size": "46mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-113.webp",
+    "source": "https://www.canends.com/Alu-113.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Aluminium Easy Open Ends - 113 (46mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Dia",
+            "54.70 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.90 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "4.2 ± 0.20 mm"
+          ],
+          [
+            "Curl Opening",
+            "≥ 3.20 mm"
+          ],
+          [
+            "Pop Force",
+            "15 - 25"
+          ],
+          [
+            "Pull Force",
+            "20 - 30"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-5-202",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "202",
+    "size": "52mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-202.webp",
+    "source": "https://www.canends.com/Alu-202.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Aluminium Easy Open Ends - 202 (52mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Match Tank Dia",
+            "52.60 ± 0.10 mm"
+          ],
+          [
+            "Outer Dia",
+            "62.0 ± 0.15 mm"
+          ],
+          [
+            "Cutting Line",
+            "0.12 ± 0.03 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.40 ± 0.15 mm"
+          ],
+          [
+            "Chunk Fit Dia",
+            "51.6 mm"
+          ],
+          [
+            "Full Opening Force",
+            "2.0 ± 2.5 kg"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-5-209",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "209",
+    "size": "63mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-209.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "easy-5-211",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "211",
+    "size": "65mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-211.webp",
+    "source": "https://www.canends.com/Alu-211.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Aluminium Easy Open Ends - 211 (65mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Match Tank Dia",
+            "65.60 mm"
+          ],
+          [
+            "Outer Dia",
+            "74.30 ± 0.15 mm"
+          ],
+          [
+            "Cutting Line",
+            "0.12 ± 0.03 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.00 ± 0.15 mm"
+          ],
+          [
+            "Chunk Fit Dia",
+            "65.2 mm"
+          ],
+          [
+            "Full Opening Force",
+            "3.0 ± 1.0 kg"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-5-300",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "300",
+    "size": "73mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-300.webp",
+    "source": "https://www.canends.com/Alu-300.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Aluminium Easy Open Ends - 300 (73mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Match Tank Dia",
+            "72.90 mm"
+          ],
+          [
+            "Outer Dia",
+            "82.60 ± 0.15 mm"
+          ],
+          [
+            "Cutting Line",
+            "0.12 ± 0.03 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.00 ± 0.15 mm"
+          ],
+          [
+            "Chunk Fit Dia",
+            "72.4 mm"
+          ],
+          [
+            "Full Opening Force",
+            "3.0 ± 1.0 kg"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-5-307",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "307",
+    "size": "83mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-307.webp",
+    "source": "https://www.canends.com/Alu-307.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Aluminium Easy Open Ends - 307 (83mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Match Tank Dia",
+            "83.30 mm"
+          ],
+          [
+            "Outer Dia",
+            "92.80 ± 0.15 mm"
+          ],
+          [
+            "Cutting Line",
+            "0.12 ± 0.03 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.00 ± 0.15 mm"
+          ],
+          [
+            "Chunk Fit Dia",
+            "82.3 mm"
+          ],
+          [
+            "Full Opening Force",
+            "2.5 ± 0.5 kg"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-5-401",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "401",
+    "size": "99mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-401.webp",
+    "source": "https://www.canends.com/Alu-401.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Aluminium Easy Open Ends - 401 (99mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Match Tank Dia",
+            "98.90 mm"
+          ],
+          [
+            "Outer Dia",
+            "108.60 ± 0.15 mm"
+          ],
+          [
+            "Cutting Line",
+            "0.12 ± 0.03 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.00 ± 0.15 mm"
+          ],
+          [
+            "Chunk Fit Dia",
+            "98.4 mm"
+          ],
+          [
+            "Full Opening Force",
+            "3.0 ± 1.0 kg"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-5-404",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "404",
+    "size": "105mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-404.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "easy-5-502",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "502",
+    "size": "127mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-502.webp",
+    "source": "https://www.canends.com/Alu-502.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [
+      {
+        "title": "Aluminium Easy Open Ends - 502 (127mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Match Tank Dia",
+            "126.5 mm"
+          ],
+          [
+            "Outer Dia",
+            "136.80 ± 0.15 mm"
+          ],
+          [
+            "Cutting Line",
+            "0.12 ± 0.03 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.00 ± 0.15 mm"
+          ],
+          [
+            "Chunk Fit Dia",
+            "126.0 mm"
+          ],
+          [
+            "Full Opening Force",
+            "3.0 ± 1.0 kg"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "easy-5-603",
+    "family": "easy",
+    "type": "Aluminium full aperture",
+    "model": "603",
+    "size": "153mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-5-603.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "easy-6-211",
+    "family": "easy",
+    "type": "Aluminium pour aperture",
+    "model": "211",
+    "size": "65mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-6-211.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "easy-6-401",
+    "family": "easy",
+    "type": "Aluminium pour aperture",
+    "model": "401",
+    "size": "99mm",
+    "material": "Aluminium",
+    "photo": "/assets/easy-6-401.webp",
+    "source": "https://www.canends.com/easy-open-ends.php",
+    "listing": "https://www.canends.com/easy-open-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "peel-1-211",
+    "family": "peel",
+    "type": "Peel Off Ends",
+    "model": "211",
+    "size": "65mm",
+    "material": "",
+    "photo": "/assets/peel-1-211.webp",
+    "source": "https://www.canends.com/peel-off-ends.php",
+    "listing": "https://www.canends.com/peel-off-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "peel-1-300",
+    "family": "peel",
+    "type": "Peel Off Ends",
+    "model": "300",
+    "size": "73mm",
+    "material": "",
+    "photo": "/assets/peel-1-300.webp",
+    "source": "https://www.canends.com/POE300.php",
+    "listing": "https://www.canends.com/peel-off-ends.php",
+    "tables": [
+      {
+        "title": "Peel Off Ends - 300 (73mm)",
+        "columns": [
+          "Dimension",
+          "Specification Range"
+        ],
+        "rows": [
+          [
+            "Curl Height or Ends per 2”",
+            "25 - 27"
+          ],
+          [
+            "Curl Diameter",
+            "82.10 ± 0.20 mm"
+          ],
+          [
+            "Countersink Depth",
+            "3.00 ± 0.10 mm"
+          ],
+          [
+            "Compound Weight",
+            "85 - 105 mg"
+          ],
+          [
+            "1st Pull",
+            "N/A"
+          ],
+          [
+            "2nd Pull",
+            "N/A"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "peel-1-307",
+    "family": "peel",
+    "type": "Peel Off Ends",
+    "model": "307",
+    "size": "83mm",
+    "material": "",
+    "photo": "/assets/peel-1-307.webp",
+    "source": "https://www.canends.com/peel-off-ends.php",
+    "listing": "https://www.canends.com/peel-off-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "peel-1-401",
+    "family": "peel",
+    "type": "Peel Off Ends",
+    "model": "401",
+    "size": "99mm",
+    "material": "",
+    "photo": "/assets/peel-1-401.webp",
+    "source": "https://www.canends.com/POE401.php",
+    "listing": "https://www.canends.com/peel-off-ends.php",
+    "tables": [
+      {
+        "title": "Peel Off Ends - 401 (99mm)",
+        "columns": [
+          "Dimension",
+          "Specification Range"
+        ],
+        "rows": [
+          [
+            "Curl Height or Ends per 2”",
+            "0.085” REF"
+          ],
+          [
+            "Curl Diameter",
+            "4.286” ± 0.006”"
+          ],
+          [
+            "Countersink Depth",
+            "0.116” ± 0.004”"
+          ],
+          [
+            "Compound Weight",
+            "85 - 105 mg"
+          ],
+          [
+            "1st Pull",
+            "5.2 ± 1.6 lbs"
+          ],
+          [
+            "2nd Pull",
+            "N/A"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "peel-1-401rp",
+    "family": "peel",
+    "type": "Peel Off Ends",
+    "model": "401RP",
+    "size": "99mm",
+    "material": "",
+    "photo": "/assets/peel-1-401rp.webp",
+    "source": "https://www.canends.com/peel-off-ends.php",
+    "listing": "https://www.canends.com/peel-off-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "peel-1-502",
+    "family": "peel",
+    "type": "Peel Off Ends",
+    "model": "502",
+    "size": "127mm",
+    "material": "",
+    "photo": "/assets/peel-1-502.webp",
+    "source": "https://www.canends.com/peel-off-ends.php",
+    "listing": "https://www.canends.com/peel-off-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "peel-1-603",
+    "family": "peel",
+    "type": "Peel Off Ends",
+    "model": "603",
+    "size": "153mm",
+    "material": "",
+    "photo": "/assets/peel-1-603.webp",
+    "source": "https://www.canends.com/peel-off-ends.php",
+    "listing": "https://www.canends.com/peel-off-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "peel-1-709",
+    "family": "peel",
+    "type": "Peel Off Ends",
+    "model": "709",
+    "size": "189mm",
+    "material": "",
+    "photo": "/assets/peel-1-709.webp",
+    "source": "https://www.canends.com/peel-off-ends.php",
+    "listing": "https://www.canends.com/peel-off-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "beverage-1-113",
+    "family": "beverage",
+    "type": "Ring Pull Tab",
+    "model": "113",
+    "size": "46mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-1-113.webp",
+    "source": "https://www.canends.com/BE113rpt.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [
+      {
+        "title": "Easy Open Ends - RPT : 113 (46mm)",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.220 mm",
+            "Pop",
+            "6.7 ~ 15 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "54.40 ± 0.25 mm",
+            "Push",
+            "15 ~ 40 N"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm",
+            "Buckle",
+            "≥ 180 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "5.40 ± 0.13 mm",
+            "ERV",
+            "Max ≤ 15, Avg ≤ 8"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.50 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 27 Pcs"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "beverage-1-200",
+    "family": "beverage",
+    "type": "Ring Pull Tab",
+    "model": "200",
+    "size": "50mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-1-200.webp",
+    "source": "https://www.canends.com/BE200rpt.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [
+      {
+        "title": "Easy Open Ends - RPT : 200 (50mm) - 2Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.240 mm",
+            "Pop",
+            "Max ≤ 31 N, Avg ≤ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "57.40 ± 0.25 mm",
+            "Push",
+            "Max ≤ 45 N, Avg ≤ 36 N"
+          ],
+          [
+            "Curl Height",
+            "2.10 ± 0.20 mm",
+            "Buckle",
+            "≥ 610 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.50 ± 0.13 mm",
+            "ERV",
+            "Beer: Max ≤ 75mA, Avg ≤ 50mA Beverage: Max ≤ 30mA, Avg ≤ 8mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.72 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 27 Pcs"
+          ]
+        ]
+      },
+      {
+        "title": "Easy Open Ends - RPT : 200 (50mm) - 3Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.220/0.240 mm",
+            "Pop",
+            "6.7 ~ 15 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "59.10 ± 0.25 mm",
+            "Push",
+            "15 ~ 40 N"
+          ],
+          [
+            "Curl Height",
+            "2.20 ± 0.20 mm",
+            "Buckle",
+            "≥ 180 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.00 ± 0.13 mm",
+            "ERV",
+            "Max ≤ 15, Avg ≤ 8 mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 3.07 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "22 ~ 25 Pcs"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "beverage-1-202w",
+    "family": "beverage",
+    "type": "Ring Pull Tab",
+    "model": "202W",
+    "size": "52mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-1-202w.webp",
+    "source": "https://www.canends.com/BE202rpt.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [
+      {
+        "title": "Easy Open Ends - RPT : 202 (52mm) - 2Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.224 ± 0.005 mm",
+            "Pop",
+            "Max ≤ 31 N, Avg ≤ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "59.44 ± 0.25 mm",
+            "Push",
+            "Max ≤ 45 N, Avg ≤ 36 N"
+          ],
+          [
+            "Curl Height",
+            "2.03 ± 0.20 mm",
+            "Buckle",
+            "≥ 610 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.86 ± 0.13 mm",
+            "ERV",
+            "Max ≤ 8mA, Avg ≤ 2mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.72 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 28 Pcs"
+          ]
+        ]
+      }
+    ],
+    "note": "The linked specification omits the letter suffix. Confirm the exact variant with Can Ends."
+  },
+  {
+    "id": "beverage-1-206n",
+    "family": "beverage",
+    "type": "Ring Pull Tab",
+    "model": "206N",
+    "size": "56mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-1-206n.webp",
+    "source": "https://www.canends.com/BE206rpt.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [
+      {
+        "title": "Easy Open Ends - RPT : 206 (56mm) - 2Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.265 ± 0.005 mm",
+            "Pop",
+            "Max ≤ 31 N, Avg ≤ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "64.82 ± 0.25 mm",
+            "Push",
+            "Max ≤ 45 N, Avg ≤ 36 N"
+          ],
+          [
+            "Curl Height",
+            "2.01 ± 0.20 mm",
+            "Buckle",
+            "≥ 610 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.35 ± 0.13 mm",
+            "ERV",
+            "Beer: Max ≤ 75, Avg ≤ 50 Beverage: Max ≤ 30, Avg ≤ 8"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.72 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 28 Pcs"
+          ]
+        ]
+      }
+    ],
+    "note": "The linked specification omits the letter suffix. Confirm the exact variant with Can Ends."
+  },
+  {
+    "id": "beverage-1-209evap",
+    "family": "beverage",
+    "type": "Ring Pull Tab",
+    "model": "209EVAP",
+    "size": "63mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-1-209evap.webp",
+    "source": "https://www.canends.com/bev-ends.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "beverage-1-211",
+    "family": "beverage",
+    "type": "Ring Pull Tab",
+    "model": "211",
+    "size": "65mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-1-211.webp",
+    "source": "https://www.canends.com/bev-ends.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "beverage-1-300evap",
+    "family": "beverage",
+    "type": "Ring Pull Tab",
+    "model": "300EVAP",
+    "size": "73mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-1-300evap.webp",
+    "source": "https://www.canends.com/bev-ends.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "beverage-1-307",
+    "family": "beverage",
+    "type": "Ring Pull Tab",
+    "model": "307",
+    "size": "83mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-1-307.webp",
+    "source": "https://www.canends.com/bev-ends.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "beverage-2-113",
+    "family": "beverage",
+    "type": "Stay On Tab",
+    "model": "113",
+    "size": "46mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-2-113.webp",
+    "source": "https://www.canends.com/BE113sot.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [
+      {
+        "title": "Easy Open Ends - SOT : 113 (46mm)",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.220 mm",
+            "Pop",
+            "6.7 ~ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "54.40 ± 0.25 mm",
+            "Push",
+            "15 ~ 30 N"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm",
+            "Buckle",
+            "≥ 180 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "5.40 ± 0.13 mm",
+            "ERV",
+            "Max ≤ 15, Avg ≤ 8"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.50 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 27 Pcs"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "beverage-2-200",
+    "family": "beverage",
+    "type": "Stay On Tab",
+    "model": "200",
+    "size": "50mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-2-200.webp",
+    "source": "https://www.canends.com/BE200sot.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [
+      {
+        "title": "Easy Open Ends - SOT : 200 (50mm) - 2Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.240 mm",
+            "Pop",
+            "Max ≤ 31 N, Avg ≤ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "57.40 ± 0.25 mm",
+            "Push",
+            "Max ≤ 45 N, Avg ≤ 36 N"
+          ],
+          [
+            "Curl Height",
+            "2.10 ± 0.20 mm",
+            "Buckle",
+            "≥ 610 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.50 ± 0.13 mm",
+            "ERV",
+            "Beer: Max ≤ 75mA, Avg ≤ 50mA Beverage: Max ≤ 30mA, Avg ≤ 8mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.72 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 27 Pcs"
+          ]
+        ]
+      },
+      {
+        "title": "Easy Open Ends - SOT : 200 (50mm) - 3Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.220/0.240 mm",
+            "Pop",
+            "6.7 ~ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "59.10 ± 0.25 mm",
+            "Push",
+            "15 ~ 30 N"
+          ],
+          [
+            "Curl Height",
+            "2.20 ± 0.20 mm",
+            "Buckle",
+            "≥ 180 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.00 ± 0.13 mm",
+            "ERV",
+            "Max ≤ 15, Avg ≤ 8 mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 3.07 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "22 ~ 25 Pcs"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "beverage-2-202w",
+    "family": "beverage",
+    "type": "Stay On Tab",
+    "model": "202W",
+    "size": "52mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-2-202w.webp",
+    "source": "https://www.canends.com/BE202sot.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [
+      {
+        "title": "Easy Open Ends - SOT : 202 (52mm) - 2Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.224 ± 0.005 mm",
+            "Pop",
+            "Max ≤ 31 N, Avg ≤ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "59.44 ± 0.25 mm",
+            "Push",
+            "Max ≤ 45 N, Avg ≤ 36 N"
+          ],
+          [
+            "Curl Height",
+            "2.03 ± 0.20 mm",
+            "Buckle",
+            "≥ 610 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.86 ± 0.13 mm",
+            "ERV",
+            "Max ≤ 8mA, Avg ≤ 2mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.72 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 28 Pcs"
+          ]
+        ]
+      },
+      {
+        "title": "Easy Open Ends - SOT : 202 (52mm) - 3Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.224 ± 0.005 mm",
+            "Pop",
+            "7 ~ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "59.44 ± 0.25 mm",
+            "Push",
+            "15 ~ 30 N"
+          ],
+          [
+            "Curl Height",
+            "2.03 ± 0.20 mm",
+            "Buckle",
+            "≥ 180 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.86 ± 0.13 mm",
+            "ERV",
+            "Max ≤ 15, Avg ≤ 8 mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.72 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 28 Pcs"
+          ]
+        ]
+      }
+    ],
+    "note": "The linked specification omits the letter suffix. Confirm the exact variant with Can Ends."
+  },
+  {
+    "id": "beverage-2-206",
+    "family": "beverage",
+    "type": "Stay On Tab",
+    "model": "206",
+    "size": "56mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-2-206.webp",
+    "source": "https://www.canends.com/BE206sot.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [
+      {
+        "title": "Easy Open Ends - SOT : 206 (56mm) - 2Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.265 ± 0.005 mm",
+            "Pop",
+            "Max ≤ 31 N, Avg ≤ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "64.82 ± 0.25 mm",
+            "Push",
+            "Max ≤ 45 N, Avg ≤ 36 N"
+          ],
+          [
+            "Curl Height",
+            "2.01 ± 0.20 mm",
+            "Buckle",
+            "≥ 610 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.35 ± 0.13 mm",
+            "ERV",
+            "Beer: Max ≤ 75mA, Avg ≤ 50mA Beverage: Max ≤ 30mA, Avg ≤ 8mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.72 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "24 ~ 28 Pcs"
+          ]
+        ]
+      },
+      {
+        "title": "Easy Open Ends - SOT : 206 (56mm) - 3Pc Can",
+        "columns": [
+          "Physical Specification",
+          "Value",
+          "Functional Specification",
+          "Value"
+        ],
+        "rows": [
+          [
+            "End Thickness(bare)",
+            "0.240 ± 0.005 mm",
+            "Pop",
+            "6.7 ~ 20 N"
+          ],
+          [
+            "Outside Curl Diameter",
+            "64.77 ± 0.25 mm",
+            "Push",
+            "15 ~ 30 N"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm",
+            "Buckle",
+            "≥ 180 kPa"
+          ],
+          [
+            "Countersink Depth",
+            "6.40 ± 0.13 mm",
+            "ERV",
+            "Max ≤ 15, Avg ≤ 8 mA"
+          ],
+          [
+            "Curl Opening",
+            "≥ 2.72 mm"
+          ],
+          [
+            "Ends Per 2 inch(50.8mm)",
+            "22 ~ 27 Pcs"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "beverage-2-206w",
+    "family": "beverage",
+    "type": "Stay On Tab",
+    "model": "206W",
+    "size": "56mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-2-206w.webp",
+    "source": "https://www.canends.com/bev-ends.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "beverage-2-307",
+    "family": "beverage",
+    "type": "Stay On Tab",
+    "model": "307",
+    "size": "83mm",
+    "material": "Aluminium (family)",
+    "photo": "/assets/beverage-2-307.webp",
+    "source": "https://www.canends.com/bev-ends.php",
+    "listing": "https://www.canends.com/bev-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "lever-1-202",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "202",
+    "size": "52mm",
+    "material": "",
+    "photo": "/assets/lever-1-202.webp",
+    "source": "https://www.canends.com/penny-lever-ends.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "lever-1-211",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "211",
+    "size": "65mm",
+    "material": "",
+    "photo": "/assets/lever-1-211.webp",
+    "source": "https://www.canends.com/penny-lever-ends.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "lever-1-300",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "300",
+    "size": "73mm",
+    "material": "",
+    "photo": "/assets/lever-1-300.webp",
+    "source": "https://www.canends.com/penny-lever-ends.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "lever-1-307",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "307",
+    "size": "83mm",
+    "material": "",
+    "photo": "/assets/lever-1-307.webp",
+    "source": "https://www.canends.com/penny-lever-ends.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "lever-1-401",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "401",
+    "size": "99mm",
+    "material": "",
+    "photo": "/assets/lever-1-401.webp",
+    "source": "https://www.canends.com/RLT401.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [
+      {
+        "title": "Penny Lever Ends - 401 (99mm)",
+        "columns": [
+          "Ring",
+          "Value",
+          "Lid",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outer Dia",
+            "109 ± 0.20 mm",
+            "Outer Dia",
+            "89.0 ± 0.10 mm"
+          ],
+          [
+            "Counter Sink",
+            "2.97 ± 0.15 mm",
+            "Counter Sink",
+            "5.35 ± 0.15 mm"
+          ],
+          [
+            "Curl Height",
+            "2.05 ± 0.15 mm",
+            "Curl Height",
+            "1.90 ± 0.20 mm"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "lever-1-404",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "404",
+    "size": "105mm",
+    "material": "",
+    "photo": "/assets/lever-1-404.webp",
+    "source": "https://www.canends.com/penny-lever-ends.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "lever-1-502",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "502",
+    "size": "127mm",
+    "material": "",
+    "photo": "/assets/lever-1-502.webp",
+    "source": "https://www.canends.com/RLT502.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [
+      {
+        "title": "Penny Lever Ends - 502 (127mm)",
+        "columns": [
+          "Ring",
+          "Value",
+          "Lid",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outer Dia",
+            "137 ± 0.20 mm",
+            "Outer Dia",
+            "116 ± 0.30 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.25 ± 0.15 mm",
+            "Counter Sink",
+            "5.15 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm",
+            "Curl Height",
+            "2.05 ± 0.15 mm"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "lever-1-509",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "509",
+    "size": "138mm",
+    "material": "",
+    "photo": "/assets/lever-1-509.webp",
+    "source": "https://www.canends.com/penny-lever-ends.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "lever-1-603",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "603",
+    "size": "153mm",
+    "material": "",
+    "photo": "/assets/lever-1-603.webp",
+    "source": "https://www.canends.com/RLT603.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [
+      {
+        "title": "Penny Lever Ends - 603 (153mm)",
+        "columns": [
+          "Ring",
+          "Value",
+          "Lid",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outer Dia",
+            "164.35 ± 0.15 mm",
+            "Outer Dia",
+            "140.50 ± 0.20 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.16 ± 0.15 mm",
+            "Counter Sink",
+            "6.15 ± 0.15 mm"
+          ],
+          [
+            "Curl Height",
+            "2.00 ± 0.20 mm",
+            "Curl Height",
+            "2.00 ± 0.20 mm"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "lever-1-700",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "700",
+    "size": "173mm",
+    "material": "",
+    "photo": "/assets/lever-1-700.webp",
+    "source": "https://www.canends.com/penny-lever-ends.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "lever-1-709",
+    "family": "lever",
+    "type": "Penny Lever Ends",
+    "model": "709",
+    "size": "189mm",
+    "material": "",
+    "photo": "/assets/lever-1-709.webp",
+    "source": "https://www.canends.com/RLT709.php",
+    "listing": "https://www.canends.com/penny-lever-ends.php",
+    "tables": [
+      {
+        "title": "Penny Lever Ends - 709 (189mm)",
+        "columns": [
+          "Ring",
+          "Value",
+          "Lid",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outer Dia",
+            "200.40 ± 0.20 mm",
+            "Outer Dia",
+            "173.40 ± 0.30 mm"
+          ],
+          [
+            "Counter Sink",
+            "3.56 ± 0.10 mm",
+            "Counter Sink",
+            "6.50 ± 0.20 mm"
+          ],
+          [
+            "Curl Height",
+            "2.10 ± 0.20 mm",
+            "Curl Height",
+            "2.30 ± 0.20 mm"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-200",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "200",
+    "size": "50mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-200.webp",
+    "source": "https://www.canends.com/SE200.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 200 (50mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "59.00 - 59.20 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.85 - 2.05 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "25 - 28 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "2.95 - 3.15 mm"
+          ],
+          [
+            "End Weight",
+            "5.05 - 5.15g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-202",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "202",
+    "size": "52mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-202.webp",
+    "source": "https://www.canends.com/SE202.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 202 (52mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "61.20 - 61.35 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.20 mm"
+          ],
+          [
+            "Curl Height",
+            "1.70 - 1.95 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "25 - 28 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "3.00 - 3.20 mm"
+          ],
+          [
+            "End Weight",
+            "4.6 - 4.8g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-209",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "209",
+    "size": "63mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-209.webp",
+    "source": "https://www.canends.com/SE209.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 209 (63mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "72.00 - 72.20 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.50 mm"
+          ],
+          [
+            "Curl Height",
+            "1.85 - 2.05 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "26 - 29 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "3.00 - 3.20 mm"
+          ],
+          [
+            "End Weight",
+            "7.3 - 7.5g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-211",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "211",
+    "size": "65mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-211.webp",
+    "source": "https://www.canends.com/SE211.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 211 (65mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "74.70 - 74.90 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.50 mm"
+          ],
+          [
+            "Curl Height",
+            "1.85 - 1.95 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "25 - 28 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "2.85 - 3.05 mm"
+          ],
+          [
+            "End Weight",
+            "7.3 - 7.5g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-214",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "214",
+    "size": "70mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-214.webp",
+    "source": "https://www.canends.com/SE214.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 214 (70mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "79.00 - 79.20 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.50 mm"
+          ],
+          [
+            "Curl Height",
+            "1.85 - 2.05 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "23 - 25 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "2.90 - 3.10 mm"
+          ],
+          [
+            "End Weight",
+            "8.4 - 8.6g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-300",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "300",
+    "size": "73mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-300.webp",
+    "source": "https://www.canends.com/SE300.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 300 (73mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "82.30 - 82.50 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.50 mm"
+          ],
+          [
+            "Curl Height",
+            "1.80 - 2.00 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "27 - 29 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "2.85 - 3.05 mm"
+          ],
+          [
+            "End Weight",
+            "9.2 - 9.8g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-305",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "305",
+    "size": "80.5mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-305.webp",
+    "source": "https://www.canends.com/SE305.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 305 (80mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "89.80 - 90.00 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.07 mm"
+          ],
+          [
+            "Curl Height",
+            "1.85 - 2.05 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "25 - 28 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "2.95 - 3.15 mm"
+          ],
+          [
+            "End Weight",
+            "11.2 - 11.9g"
+          ]
+        ]
+      }
+    ],
+    "note": "The size list gives 80.5mm and the linked sheet says 80mm. Please confirm the nominal size before ordering."
+  },
+  {
+    "id": "sanitary-1-307",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "307",
+    "size": "83mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-307.webp",
+    "source": "https://www.canends.com/SE307.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 307 (83mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "93.10 - 93.30 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.50 mm"
+          ],
+          [
+            "Curl Height",
+            "1.85 - 2.05 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "25 - 28 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "2.95 - 3.10 mm"
+          ],
+          [
+            "End Weight",
+            "11.5 - 12.2g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-401",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "401",
+    "size": "99mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-401.webp",
+    "source": "https://www.canends.com/SE401.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 401 (99mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "108.65 - 108.85 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.50 mm"
+          ],
+          [
+            "Curl Height",
+            "1.90 - 2.10 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "25 - 28 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "2.90 - 3.10 mm"
+          ],
+          [
+            "End Weight",
+            "16.5 - 16.7g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-404",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "404",
+    "size": "105mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-404.webp",
+    "source": "https://www.canends.com/sanitary-ends.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-502",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "502",
+    "size": "127mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-502.webp",
+    "source": "https://www.canends.com/sanitary-ends.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-509",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "509",
+    "size": "138mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-509.webp",
+    "source": "https://www.canends.com/sanitary-ends.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-603",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "603",
+    "size": "153mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-603.webp",
+    "source": "https://www.canends.com/SE603.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [
+      {
+        "title": "Sanitary Ends - 603 (153mm)",
+        "columns": [
+          "Dimension",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Outside Curl Diameter",
+            "163.70 - 163.90 mm"
+          ],
+          [
+            "Curl Opening",
+            "3.70 mm"
+          ],
+          [
+            "Curl Height",
+            "2.05 - 2.25 mm"
+          ],
+          [
+            "Ends of 2 Inch",
+            "24 - 27 Pcs"
+          ],
+          [
+            "Countersink Depth",
+            "3.16 - 3.36 mm"
+          ],
+          [
+            "End Weight",
+            "43 - 44g"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-700",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "700",
+    "size": "173mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-700.webp",
+    "source": "https://www.canends.com/sanitary-ends.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "sanitary-1-709",
+    "family": "sanitary",
+    "type": "Sanitary Ends",
+    "model": "709",
+    "size": "189mm",
+    "material": "Tinplate / TFS (family)",
+    "photo": "/assets/sanitary-1-709.webp",
+    "source": "https://www.canends.com/sanitary-ends.php",
+    "listing": "https://www.canends.com/sanitary-ends.php",
+    "tables": [],
+    "note": ""
+  },
+  {
+    "id": "drink-1",
+    "family": "drink",
+    "type": "Beverage Cans",
+    "model": "185ML",
+    "size": "202 BODY X 200 NECK",
+    "material": "",
+    "photo": "/assets/drink-1.webp",
+    "source": "https://www.canends.com/beverage-can.php#collapseOne",
+    "listing": "https://www.canends.com/beverage-can.php",
+    "tables": [
+      {
+        "title": "CAN SIZE : 185ML X 202 BODY X 200 NECK",
+        "columns": [
+          "Item",
+          "Description",
+          "mm",
+          "±",
+          "Inch",
+          "±"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outside Body Diameter",
+            "53.098",
+            "0.01",
+            "2.0905",
+            "0.0004"
+          ],
+          [
+            "B",
+            "Factory Finished Can Height",
+            "103.38",
+            "0.25",
+            "4.070",
+            "0.010"
+          ],
+          [
+            "C",
+            "Dome Depth",
+            "9.70",
+            "0.13",
+            "0.382",
+            "0.005"
+          ],
+          [
+            "D",
+            "Neck Plug Diameter",
+            "50.00",
+            "0.13",
+            "1.969",
+            "0.005"
+          ],
+          [
+            "E",
+            "Flange Diameter",
+            "54.54",
+            "max",
+            "2.147",
+            "max"
+          ],
+          [
+            "F",
+            "Stand Diameter",
+            "46.36",
+            "ref",
+            "1.825",
+            "ref"
+          ],
+          [
+            "G",
+            "Flange Width",
+            "2.10",
+            "0.20",
+            "0.083",
+            "0.008"
+          ],
+          [
+            "H",
+            "Over Flange Radius",
+            "1.55",
+            "ref",
+            "0.061",
+            "ref"
+          ],
+          [
+            "I",
+            "Flange Angle",
+            "0-7",
+            "deg",
+            "0-7",
+            "deg"
+          ],
+          [
+            "J",
+            "Seaming Clearance",
+            "3.05",
+            "min",
+            "0.120",
+            "min"
+          ],
+          [
+            "K",
+            "Neck Angle",
+            "33.0",
+            "deg",
+            "33.0",
+            "deg"
+          ],
+          [
+            "L",
+            "Neck Height",
+            "9.80",
+            "ref",
+            "0.386",
+            "ref"
+          ],
+          [
+            "1",
+            "Dome Reversal Pressure (min)",
+            "6.32",
+            "Bar",
+            "93",
+            "PSI"
+          ],
+          [
+            "2",
+            "Axial Load Strength (min)",
+            "85",
+            "KG",
+            "834",
+            "N"
+          ],
+          [
+            "3",
+            "Freeboard",
+            "14.1",
+            "ref",
+            "0.56",
+            "ref"
+          ],
+          [
+            "4",
+            "Brimful Capacity (ml)",
+            "279",
+            "3",
+            "279",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "note": "Check the original units, capacities and inch tolerances with Can Ends before use. Values are shown as published."
+  },
+  {
+    "id": "drink-2",
+    "family": "drink",
+    "type": "Beverage Cans",
+    "model": "250ML",
+    "size": "202 BODY X 200 NECK",
+    "material": "",
+    "photo": "/assets/drink-1.webp",
+    "source": "https://www.canends.com/beverage-can.php#collapseTwo",
+    "listing": "https://www.canends.com/beverage-can.php",
+    "tables": [
+      {
+        "title": "CAN SIZE: 250ML X 202 BODY X 200 NECK",
+        "columns": [
+          "Item",
+          "Description",
+          "mm",
+          "±",
+          "Inch",
+          "±"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outside Body Diameter",
+            "53.070",
+            "0.01",
+            "2.0894",
+            "0.0004"
+          ],
+          [
+            "B",
+            "Factory Finished Can Height",
+            "134.09",
+            "0.25",
+            "5.279",
+            "0.010"
+          ],
+          [
+            "C",
+            "Dome Depth",
+            "9.70",
+            "0.13",
+            "0.382",
+            "0.005"
+          ],
+          [
+            "D",
+            "Neck Plug Diameter",
+            "50.00",
+            "0.13",
+            "1.969",
+            "0.005"
+          ],
+          [
+            "E",
+            "Flange Diameter",
+            "54.54",
+            "max",
+            "2.147",
+            "max"
+          ],
+          [
+            "F",
+            "Stand Diameter",
+            "46.36",
+            "ref",
+            "1.825",
+            "ref"
+          ],
+          [
+            "G",
+            "Flange Width",
+            "2.10",
+            "0.20",
+            "0.083",
+            "0.008"
+          ],
+          [
+            "H",
+            "Over Flange Radius",
+            "1.55",
+            "ref",
+            "0.061",
+            "ref"
+          ],
+          [
+            "I",
+            "Flange Angle",
+            "0-7",
+            "deg",
+            "0-7",
+            "deg"
+          ],
+          [
+            "J",
+            "Seaming Clearance",
+            "3.05",
+            "min",
+            "0.120",
+            "min"
+          ],
+          [
+            "K",
+            "Neck Angle",
+            "33.0",
+            "deg",
+            "33.0",
+            "deg"
+          ],
+          [
+            "L",
+            "Neck Height",
+            "9.80",
+            "ref",
+            "0.386",
+            "ref"
+          ],
+          [
+            "1",
+            "Dome Reversal Pressure (min)",
+            "6.32",
+            "Bar",
+            "93",
+            "Bar"
+          ],
+          [
+            "2",
+            "Axial Load Strength (min)",
+            "85",
+            "KG",
+            "834",
+            "KG"
+          ],
+          [
+            "3",
+            "Freeboard",
+            "14.1",
+            "ref",
+            "0.56",
+            "ref"
+          ],
+          [
+            "4",
+            "Brimful Capacity (ml)",
+            "279",
+            "3",
+            "279",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "note": "Check the original units, capacities and inch tolerances with Can Ends before use. Values are shown as published."
+  },
+  {
+    "id": "drink-3",
+    "family": "drink",
+    "type": "Beverage Cans",
+    "model": "330ML",
+    "size": "211 BODY X 202 NECK",
+    "material": "",
+    "photo": "/assets/drink-1.webp",
+    "source": "https://www.canends.com/beverage-can.php#collapseThree",
+    "listing": "https://www.canends.com/beverage-can.php",
+    "tables": [
+      {
+        "title": "CAN SIZE : 330ML X 211 BODY X 202 NECK",
+        "columns": [
+          "Item",
+          "Description",
+          "mm",
+          "±",
+          "Inch",
+          "±"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outside Body Diameter",
+            "66.150",
+            "0.01",
+            "2.6043",
+            "0.01"
+          ],
+          [
+            "B",
+            "Factory Finished Can Height",
+            "115.20",
+            "0.25",
+            "4.535",
+            "0.25"
+          ],
+          [
+            "C",
+            "Dome Depth",
+            "10.92",
+            "0.13",
+            "0.430",
+            "0.13"
+          ],
+          [
+            "D",
+            "Neck Plug Diameter",
+            "52.40",
+            "0.13",
+            "2.063",
+            "0.013"
+          ],
+          [
+            "E",
+            "Flange Diameter",
+            "56.94",
+            "max",
+            "2.242",
+            "max"
+          ],
+          [
+            "F",
+            "Stand Diameter",
+            "48.01",
+            "ref",
+            "1.890",
+            "ref"
+          ],
+          [
+            "G",
+            "Flange Width",
+            "2.10",
+            "0.20",
+            "0.083",
+            "0.020"
+          ],
+          [
+            "H",
+            "Over Flange Radius",
+            "1.55",
+            "ref",
+            "0.061",
+            "ref"
+          ],
+          [
+            "I",
+            "Flange Angle",
+            "0-7",
+            "deg",
+            "0-7",
+            "deg"
+          ],
+          [
+            "J",
+            "Seaming Clearance",
+            "3.05",
+            "min",
+            "0.120",
+            "min"
+          ],
+          [
+            "K",
+            "Neck Angle",
+            "33.0",
+            "deg",
+            "33.0",
+            "deg"
+          ],
+          [
+            "L",
+            "Neck Height",
+            "18.16",
+            "ref",
+            "0.715",
+            "ref"
+          ],
+          [
+            "1",
+            "Dome Reversal Pressure (min)",
+            "6.32",
+            "Bar",
+            "93",
+            "Bar"
+          ],
+          [
+            "2",
+            "Axial Load Strength (min)",
+            "85",
+            "KG",
+            "834",
+            "KG"
+          ],
+          [
+            "3",
+            "Freeboard",
+            "12.2",
+            "ref",
+            "0.48",
+            "ref"
+          ],
+          [
+            "4",
+            "Brimful Capacity (ml)",
+            "356",
+            "3",
+            "356",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "note": "Check the original units, capacities and inch tolerances with Can Ends before use. Values are shown as published."
+  },
+  {
+    "id": "drink-4",
+    "family": "drink",
+    "type": "Beverage Cans",
+    "model": "500ML",
+    "size": "211 BODY X 202 NECK",
+    "material": "",
+    "photo": "/assets/drink-1.webp",
+    "source": "https://www.canends.com/beverage-can.php#collapseFour",
+    "listing": "https://www.canends.com/beverage-can.php",
+    "tables": [
+      {
+        "title": "CAN SIZE : 500ML X 211 BODY X 202 NECK",
+        "columns": [
+          "Item",
+          "Description",
+          "mm",
+          "±",
+          "Inch",
+          "±"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outside Body Diameter",
+            "66.150",
+            "0.01",
+            "2.6043",
+            "0.0004"
+          ],
+          [
+            "B",
+            "Factory Finished Can Height",
+            "168.00",
+            "0.25",
+            "6.614",
+            "0.010"
+          ],
+          [
+            "C",
+            "Dome Depth",
+            "10.92",
+            "0.13",
+            "0.430",
+            "0.005"
+          ],
+          [
+            "D",
+            "Neck Plug Diameter",
+            "52.40",
+            "0.13",
+            "2.063",
+            "0.005"
+          ],
+          [
+            "E",
+            "Flange Diameter",
+            "56.94",
+            "max",
+            "2.242",
+            "max"
+          ],
+          [
+            "F",
+            "Stand Diameter",
+            "48.01",
+            "ref",
+            "1.890",
+            "ref"
+          ],
+          [
+            "G",
+            "Flange Width",
+            "2.10",
+            "0.20",
+            "0.083",
+            "0.008"
+          ],
+          [
+            "H",
+            "Over Flange Radius",
+            "1.55",
+            "ref",
+            "0.061",
+            "ref"
+          ],
+          [
+            "I",
+            "Flange Angle",
+            "0-7",
+            "deg",
+            "0-7",
+            "deg"
+          ],
+          [
+            "J",
+            "Seaming Clearance",
+            "3.05",
+            "min",
+            "0.120",
+            "min"
+          ],
+          [
+            "K",
+            "Neck Angle",
+            "30.0",
+            "deg",
+            "30.0",
+            "deg"
+          ],
+          [
+            "L",
+            "Neck Height",
+            "18.16",
+            "ref",
+            "0.715",
+            "ref"
+          ],
+          [
+            "1",
+            "Dome Reversal Pressure (min)",
+            "6.32",
+            "Bar",
+            "93",
+            "PSI"
+          ],
+          [
+            "2",
+            "Axial Load Strength (min)",
+            "85",
+            "KG",
+            "834",
+            "N"
+          ],
+          [
+            "3",
+            "Freeboard",
+            "14",
+            "ref",
+            "0.55",
+            "ref"
+          ],
+          [
+            "4",
+            "Brimful Capacity (ml)",
+            "537",
+            "3",
+            "537",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "note": "Check the original units, capacities and inch tolerances with Can Ends before use. Values are shown as published."
+  },
+  {
+    "id": "opening-5",
+    "family": "beverage",
+    "type": "Beverage packaging sheets",
+    "model": "200 RPT LARGE OPENING END",
+    "size": "",
+    "material": "Aluminium (family)",
+    "photo": "/assets/opening-5.webp",
+    "source": "https://www.canends.com/beverage-can.php#collapseFive",
+    "listing": "https://www.canends.com/beverage-can.php",
+    "tables": [
+      {
+        "title": "END SIZE : 200 RPT LARGE OPENING END",
+        "columns": [
+          "Item",
+          "Characteristic",
+          "Specification+Tolerances"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outer Curl Diameter",
+            "56.99 ± 0.25"
+          ],
+          [
+            "B",
+            "Countersink Diameter",
+            "46.55 Reference"
+          ],
+          [
+            "C",
+            "Curl Height",
+            "2.03 ± 0.15"
+          ],
+          [
+            "D",
+            "Curl Opening",
+            "2.72 Minimum"
+          ],
+          [
+            "E",
+            "Countersink Radius",
+            "0.43 Reference"
+          ],
+          [
+            "F",
+            "Countersink Depth",
+            "6.60 ± 0.15"
+          ],
+          [
+            "G",
+            "Panel Height",
+            "2.36 Reference"
+          ],
+          [
+            "H",
+            "Chuck Wall Angle",
+            "12 Degree"
+          ],
+          [
+            "I",
+            "Inside Curl Diameter",
+            "55.48 Minimum"
+          ],
+          [
+            "1",
+            "Material",
+            "0.224 – 0.226"
+          ],
+          [
+            "2",
+            "Buckle Strength",
+            "620 KPa Minimum"
+          ],
+          [
+            "3",
+            "Internal Lacquer Type",
+            "PVC Free"
+          ],
+          [
+            "4",
+            "External Lacquer Type",
+            "Epoxy"
+          ]
+        ]
+      }
+    ],
+    "note": "The source does not specify units for every field. Confirm these with Can Ends."
+  },
+  {
+    "id": "opening-6",
+    "family": "beverage",
+    "type": "Beverage packaging sheets",
+    "model": "200 LARGE OPENING END",
+    "size": "",
+    "material": "Aluminium (family)",
+    "photo": "/assets/opening-6.webp",
+    "source": "https://www.canends.com/beverage-can.php#collapseSix",
+    "listing": "https://www.canends.com/beverage-can.php",
+    "tables": [
+      {
+        "title": "END SIZE: 200 LARGE OPENING END",
+        "columns": [
+          "Item",
+          "Characteristic",
+          "Specification+Tolerances"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outer Curl Diameter",
+            "56.99 ± 0.25"
+          ],
+          [
+            "B",
+            "Countersink Diameter",
+            "46.55 Reference"
+          ],
+          [
+            "C",
+            "Curl Height",
+            "2.03 ± 0.15"
+          ],
+          [
+            "D",
+            "Curl Opening",
+            "2.72 Minimum"
+          ],
+          [
+            "E",
+            "Countersink Radius",
+            "0.43 Reference"
+          ],
+          [
+            "F",
+            "Countersink Depth",
+            "6.60 ± 0.15"
+          ],
+          [
+            "G",
+            "Panel Height",
+            "2.36 Reference"
+          ],
+          [
+            "H",
+            "Chuck Wall Angle",
+            "12 Degree"
+          ],
+          [
+            "I",
+            "Inside Curl Diameter",
+            "55.48 Minimum"
+          ],
+          [
+            "1",
+            "Material",
+            "0.224 – 0.226"
+          ],
+          [
+            "2",
+            "Buckle Strength",
+            "620 KPa Minimum"
+          ],
+          [
+            "3",
+            "Internal Lacquer Type",
+            "PVC Free"
+          ],
+          [
+            "4",
+            "External Lacquer Type",
+            "Epoxy"
+          ]
+        ]
+      }
+    ],
+    "note": "The source does not specify units for every field. Confirm these with Can Ends."
+  },
+  {
+    "id": "opening-7",
+    "family": "beverage",
+    "type": "Beverage packaging sheets",
+    "model": "202 LARGE OPENING END",
+    "size": "",
+    "material": "Aluminium (family)",
+    "photo": "/assets/opening-7.webp",
+    "source": "https://www.canends.com/beverage-can.php#collapseSeven",
+    "listing": "https://www.canends.com/beverage-can.php",
+    "tables": [
+      {
+        "title": "END SIZE : 202 LARGE OPENING END",
+        "columns": [
+          "Item",
+          "Characteristic",
+          "Specification+Tolerances"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outer Curl Diameter",
+            "59.44 ± 0.25"
+          ],
+          [
+            "B",
+            "Countersink Diameter",
+            "48.59 Reference"
+          ],
+          [
+            "C",
+            "Curl Height",
+            "2.11 ± 0.15"
+          ],
+          [
+            "D",
+            "Curl Opening",
+            "2.72 Minimum"
+          ],
+          [
+            "E",
+            "Countersink Radius",
+            "0.50 Reference"
+          ],
+          [
+            "F",
+            "Countersink Depth",
+            "6.86 ± 0.15"
+          ],
+          [
+            "G",
+            "Panel Height",
+            "2.36 Reference"
+          ],
+          [
+            "H",
+            "Chuck Wall Angle",
+            "12 Degree"
+          ],
+          [
+            "I",
+            "Inside Curl Diameter",
+            "57.66 Minimum"
+          ],
+          [
+            "1",
+            "Material",
+            "0.224 – 0.226"
+          ],
+          [
+            "2",
+            "Buckle Strength",
+            "620 KPa Minimum"
+          ],
+          [
+            "3",
+            "Internal Lacquer Type",
+            "PVC Free"
+          ],
+          [
+            "4",
+            "External Lacquer Type",
+            "Epoxy"
+          ]
+        ]
+      }
+    ],
+    "note": "The source does not specify units for every field. Confirm these with Can Ends."
+  },
+  {
+    "id": "opening-8",
+    "family": "beverage",
+    "type": "Beverage packaging sheets",
+    "model": "202 RPT STANDARD OPENING",
+    "size": "",
+    "material": "Aluminium (family)",
+    "photo": "/assets/opening-8.webp",
+    "source": "https://www.canends.com/beverage-can.php#collapseEight",
+    "listing": "https://www.canends.com/beverage-can.php",
+    "tables": [
+      {
+        "title": "END SIZE : 202 RPT STANDARD OPENING",
+        "columns": [
+          "Item",
+          "Characteristic",
+          "Specification+Tolerances"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outer Curl Diameter",
+            "59.44 ± 0.25"
+          ],
+          [
+            "B",
+            "Countersink Diameter",
+            "48.59 Reference"
+          ],
+          [
+            "C",
+            "Curl Height",
+            "2.11 ± 0.15"
+          ],
+          [
+            "D",
+            "Curl Opening",
+            "2.72 Minimum"
+          ],
+          [
+            "E",
+            "Countersink Radius",
+            "0.50 Reference"
+          ],
+          [
+            "F",
+            "Countersink Depth",
+            "6.86 ± 0.15"
+          ],
+          [
+            "G",
+            "Panel Height",
+            "2.36 Reference"
+          ],
+          [
+            "H",
+            "Chuck Wall Angle",
+            "12 Degree"
+          ],
+          [
+            "I",
+            "Inside Curl Diameter",
+            "57.66 Minimum"
+          ],
+          [
+            "1",
+            "Material",
+            "0.224 – 0.226"
+          ],
+          [
+            "2",
+            "Buckle Strength",
+            "620 KPa Minimum"
+          ],
+          [
+            "3",
+            "Internal Lacquer Type",
+            "PVC Free"
+          ],
+          [
+            "4",
+            "External Lacquer Type",
+            "Epoxy"
+          ]
+        ]
+      }
+    ],
+    "note": "The source does not specify units for every field. Confirm these with Can Ends."
+  }
+]
