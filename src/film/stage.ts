@@ -51,25 +51,32 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
   }
   function paint(t: number) {
     if (!w || !h) return
-    const { pitch, yaw, roll, spread, distance, y, offset, weights, exit } = shot(t)
+    const { pitch, yaw, roll, spread, distance, y, offset, weights, exit, hero } = shot(t)
     const max = Math.max(...weights)
     const plane = 2 * Math.tan(Math.PI / 15)
     const height = distance * plane
     const width = height * ratio
-    const turn = rotation(pitch, yaw, roll * (portrait ? 0.69 : 1))
+    const endFocus = weights[0] + weights[2]
+    const tilt = portrait ? -0.45 * weights[1] + 0.53 * endFocus : 0.55 * max + 0.31 * weights[1]
+    const turn = rotation(pitch, yaw, roll * (portrait ? 0.69 : 1) + tilt)
     const alpha = 1 - exit
-    const heroScale = portrait ? Math.min(0.875, ratio * 1.84) : 1.088
+    const heroScale = portrait
+      ? Math.min(0.875, ratio * 1.84) * (1 + hero * (0.11 - 0.065 * ease(0.47, 0.64, ratio)))
+      : 1.088 * (1 + 0.105 * hero)
     const openScale = portrait ? Math.min(0.815, ratio * 1.18) : Math.min(1.04, ratio * 0.84)
-    const baseScale = mix(heroScale, openScale, spread) * (1 - 0.34 * max)
+    const baseScale = mix(heroScale, openScale, spread) * (1 - (portrait ? 0.16 : 0.09) * max)
     const start = ease(0.05, 0.99, t)
     camera.position.z = distance
-    const originX = width * ((portrait ? 0 : offset * 0.122) + exit * (portrait ? 1.44 : 1.15))
+    const drift = portrait ? -0.225 * endFocus : 0.069 * offset - 0.043 * weights[1]
+    const originX = width * (drift + exit * (portrait ? 1.44 : 1.15))
     const originY =
       height *
-      (portrait ? mix(-0.073, 0.049, start) - 0.066 * spread - 0.122 * ease(17, 18, t) + 0.14 * max : y)
-    const focusX = portrait ? 0 : 0.234 * width
+      (portrait
+        ? mix(-0.073, 0.049, start) - 0.066 * spread - 0.122 * ease(17, 18, t) + 0.18 * max + 0.055 * (weights[0] - weights[2])
+        : y - 0.022 * hero + 0.145 * weights[0] - 0.09 * weights[2])
+    const focusX = (portrait ? 0.085 * endFocus : 0.234) * width
     const focusY = portrait ? 0.158 * height : -0.018 * height
-    const originZ = -max * 4.2 - exit * 5
+    const originZ = -max * 2.65 - exit * 5
     const selected = weights.indexOf(max)
     pieces.forEach((piece, i) => {
       piece.visible = alpha > 0
@@ -79,17 +86,17 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
       const pos = axis
         .clone()
         .applyQuaternion(turn)
-        .multiplyScalar((1 - i) * (halfHeight + 1.22 * spread) * baseScale)
+        .multiplyScalar((1 - i) * (halfHeight + 1.37 * spread) * baseScale)
       pos.add(new T.Vector3(originX, originY, originZ))
       const baseRot = turn.clone()
       if (i === 2) baseRot.multiply(upside)
       const depth = i === 1 ? 2.85 : 3.8
       const perspective = 1 - depth / distance
-      const arc = 4 * a * (1 - a)
+      const arc = Math.sin(Math.PI * a)
       piece.position.set(
-        mix(pos.x, side * focusX * perspective, a) + arc * side * (portrait ? 0.09 : 0.53),
-        mix(pos.y, focusY * perspective, a) + arc * (i === 2 ? -0.26 : 0.26),
-        mix(pos.z, depth, a) + 0.6 * arc,
+        mix(pos.x, side * focusX * perspective, a) + arc * side * (portrait ? 0.13 : 0.44),
+        mix(pos.y, focusY * perspective, a) + arc * (i === 2 ? -0.23 : 0.18),
+        mix(pos.z, depth, a) + 0.83 * arc,
       )
       const show = rotation(i === 1 ? 0.36 : 1.04, i === 0 ? -0.65 : 0.34, i === 1 ? 0.26 : -0.24)
       piece.quaternion.copy(baseRot).slerp(show, a)
@@ -111,8 +118,8 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
       gl.render(scene, camera)
       context.clearRect(0, 0, behind.width, behind.height)
       context.drawImage(canvas, 0, 0, behind.width, behind.height)
-      behind.style.filter = 'blur(' + blur * 6 + 'px)'
-      behind.style.opacity = String((1 - 0.59 * blur) * alpha)
+      behind.style.filter = 'blur(' + blur * Math.min(3.8, w * 0.005) + 'px)'
+      behind.style.opacity = String((1 - 0.38 * blur) * alpha)
       pieces.forEach((p, i) => (p.visible = i === selected))
     } else behind.style.opacity = '0'
 
@@ -128,7 +135,7 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
       const obj = cache.get(i)!
       obj.visible = Math.abs(d) < 0.9
       if (!obj.visible) continue
-      const away = ease(0.19, 0.85, Math.abs(d))
+      const away = ease(0.13, 0.87, Math.abs(d))
       const side = i % 2 ? 1 : -1
       const lid = i < 12
       const sign = Math.sign(d)
@@ -136,13 +143,14 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
       const scale = 1 - z / distance
       const centre = portrait ? 0 : 0.239 * side
       // The products share the screen at the midpoint, then clear the copy column.
+      const sweep = ease(0.42, 0.8, Math.abs(d))
       const travel = portrait
-        ? 0.66 * away + ease(0.5, 0.74, Math.abs(d)) * 0.74
-        : 0.08 * away + ease(0.47, 0.74, Math.abs(d)) * 0.63
+        ? 0.52 * away + 0.83 * sweep
+        : 0.69 * sweep - 0.095 * Math.sin(away * Math.PI)
       obj.position.set(
         (centre + travel * side) * width * scale,
         ((portrait ? 0.158 : -0.023) +
-          sign * away * (portrait ? 0.045 : 0.189) +
+          sign * away * (portrait ? 0.086 : 0.235) +
           0.016 * Math.sin(away * Math.PI)) *
           height *
           scale,

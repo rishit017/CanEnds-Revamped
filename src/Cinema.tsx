@@ -28,6 +28,14 @@ function Letters({ text }: { text: string }) {
   ))
 }
 const poster = '/hero.webp'
+
+// Slow the playhead near each readable pose without stopping or moving the chapter anchors.
+function pacedCue(t: number) {
+  const reveal = ease(2, 2.5, t) * (1 - ease(16.5, 17, t))
+  const cycle = 2 * Math.PI
+  return t - (0.38 * reveal * Math.sin(cycle * t)) / cycle
+}
+
 export function Cinema() {
   const wrap = useRef<HTMLDivElement>(null)
   const jump = useRef((_: number) => {})
@@ -63,7 +71,7 @@ export function Cinema() {
     const progress = { t: 0 }
     let lastTime = -1
     function paint(force = false) {
-      const t = progress.t
+      const t = pacedCue(progress.t)
       if (!stage || (!force && lastTime === t)) return
       lastTime = t
       const portrait = stacked(scene.clientWidth, scene.clientHeight)
@@ -107,13 +115,14 @@ export function Cinema() {
       const focus = ease(2.23, 2.93, t) - ease(16.3, 17, t)
       const side = t < 5.5 ? pulse(t, 3) + pulse(t, 5) - pulse(t, 4) : Math.cos((t - 5) * Math.PI)
       const x = portrait ? 0 : side * focus * 22
-      const y = portrait ? 82 - 5 * floating - 24 * focus : 89 - 11 * floating + 10 * transition - 4 * focus
+      const y = portrait ? 84 - 7 * floating - 24 * focus : 94 - 16 * floating + 11 * transition - 5 * focus
       shade.style.left = 50 + x + '%'
       shade.style.top = y + '%'
       shade.style.transform = 'translate(-50%,-50%) scale(' + (1 + transition * 0.44 - focus * 0.43) + ')'
       shade.style.opacity = String(0.84 - 0.28 * floating - 0.17 * focus)
       surface.style.transform =
-        'translate3d(0,' + -4 * floating + '%,0) scale(' + (1 + 0.07 * floating + 0.03 * transition) + ')'
+        'translate3d(' + -x * 0.095 + '%,' + -4 * floating + '%,0) scale(' + (1 + 0.075 * floating + 0.05 * transition) + ')'
+      surface.style.setProperty('--floor-shift', 6 * transition - 3 * focus + '%')
       nav.forEach((n, i) => {
         const on = t >= chapters[i][1] - 0.38 && (!chapters[i + 1] || t < chapters[i + 1][1] - 0.38)
         n.classList.toggle('current', on)
@@ -141,7 +150,7 @@ export function Cinema() {
           start: 'top top',
           end: 'bottom bottom',
           animation: tween,
-          scrub: 0.18,
+          scrub: 0.64,
           invalidateOnRefresh: true,
           onRefresh: () => {
             stage?.size()

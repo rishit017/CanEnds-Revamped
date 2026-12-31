@@ -1,0 +1,192 @@
+.family-film {
+  height: calc(100svh - var(--head) + var(--ff-count) * var(--ff-length));
+}
+.ff-stage {
+  height: calc(100svh - var(--head));
+  position: sticky;
+  top: var(--head);
+  overflow: hidden;
+  background: radial-gradient(ellipse at 52% 46%, white, #e7eaed);
+}
+.ff-live,
+.ff-ready .ff-poster {
+  display: none;
+}
+.ff-ready .ff-live {
+  display: block;
+}
+.ff-static,
+.ff-static .ff-stage {
+  height: auto;
+  position: static;
+}
+.ff-live::before {
+  content: '';
+  position: absolute;
+  left: var(--ff-x, 50%);
+  top: 87%;
+  width: min(31vw, 49svh);
+  height: 6%;
+  translate: -50% -50%;
+  background: radial-gradient(ellipse closest-side, #333d4b35, transparent);
+  filter: blur(7px);
+  opacity: var(--ff-shadow, 0);
+}
+.ff-live canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ff-live::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+  transform-origin: left;
+  transform: scaleX(var(--ff-progress, 0));
+}
+.ff-top,
+.ff-bottom {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.ff-top {
+  top: 4%;
+}
+.ff-bottom {
+  bottom: 5%;
+}
+.ff-live .trail h1 {
+  font: inherit;
+  letter-spacing: inherit;
+  color: var(--ink);
+}
+.ff-skip,
+.ff-bottom a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+}
+.ff-skip:hover,
+.ff-bottom a:hover {
+  color: var(--accent);
+}
+.ff-copy {
+  position: absolute;
+  left: var(--gutter);
+  width: 37%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.ff-copy.ff-right {
+  left: auto;
+  right: var(--gutter);
+}
+.ff-copy :is(h1, h2) {
+  font-size: min(5.85vw, 9.2svh);
+  margin: 0.29em 0;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+.ff-copy p {
+  max-width: 39ch;
+}
+.ff-copy .action {
+  margin-top: 3svh;
+}
+@media (max-aspect-ratio: 1/1), (max-width: 700px) {
+  .ff-live::before {
+    top: 50%;
+    width: 50%;
+    height: 3%;
+  }
+  .family-film {
+    height: calc(100svh - var(--head) + var(--ff-count) * var(--ff-length) * 0.8);
+  }
+  .ff-top {
+    top: 1%;
+  }
+  .ff-bottom {
+    bottom: 1.4%;
+  }
+  .ff-top,
+  .ff-bottom,
+  .ff-top .trail {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .ff-top .trail > a:first-child {
+    display: none;
+  }
+  .ff-top .trail {
+    font-size: 0;
+  }
+  .ff-top .trail :is(a, h1) {
+    font-size: 12px;
+  }
+  .ff-top .trail:has(h1) a {
+    display: none;
+  }
+  .ff-copy,
+  .ff-copy.ff-right {
+    width: 90%;
+    left: 5%;
+    top: 53%;
+    translate: none;
+    text-align: center;
+  }
+  .ff-copy .micro {
+    justify-content: center;
+  }
+  .ff-copy :is(h1, h2) {
+    font-size: min(9vw, 5.1svh);
+    margin: 0.25em 0;
+  }
+  .ff-copy p {
+    font-size: clamp(13px, 1.8svh, 17px);
+    line-height: 1.45;
+    margin: auto;
+  }
+  .ff-copy .action {
+    margin-top: 1.7svh;
+  }
+  .ff-bottom .micro {
+    font-size: 9px;
+    gap: 4px;
+  }
+}
+@media (max-height: 680px) and (orientation: portrait) {
+  .ff-copy {
+    top: 50%;
+  }
+  .ff-copy .action {
+    min-height: 32px;
+    padding: 7px 16px;
+  }
+  .ff-bottom .micro {
+    display: none;
+  }
+  .ff-bottom {
+    justify-content: end;
+  }
+}
+@media (prefers-reduced-motion: reduce), (max-height: 510px) {
+  .family-film,
+  .family-film .ff-stage {
+    height: auto;
+    position: static;
+  }
+}

@@ -4,7 +4,7 @@ import * as T from 'three'
 export function lightStudio(renderer: T.WebGLRenderer, scene: T.Scene) {
   renderer.toneMapping = T.ACESFilmicToneMapping
   renderer.toneMappingExposure = 0.76
-  const key = new T.DirectionalLight(0xfffcf6, 0.65)
+  const key = new T.DirectionalLight(0xfffcf6, 0.46)
   key.position.set(-3, 6, 4)
   scene.add(key)
 }
@@ -37,6 +37,8 @@ function metal(color: number, roughness: number, wall = false) {
         + strip(angle,-2.84,.24,soft)*.64
         + strip(angle,-2.13,.105,soft)*2.5;
       light=mix(light, .32+1.72*smoothstep(-.42,.5,r.x), smoothstep(.8,1.,abs(r.y)));
+      // Broad bounce from the silver sweep fills the gaps between strip lights.
+      light = .085 + .86 * light;
       return light*vec3(.975,1.,1.046) + vec3(.07,.052,.029)*smoothstep(.18,.8,-r.y);
     }
     float dust(vec2 p) {
@@ -52,8 +54,8 @@ function metal(color: number, roughness: number, wall = false) {
     float axial = ${wall ? 'localP.y' : 'length(localP.xz)'};
     float grain = dust(floor(vec2(axial * 985.,localP.x * 8.+localP.z*3.))) - .5;
     float fleck = dust(floor((localP.xy+localP.z*.77)*1150.)) - .5;
-    roughnessFactor += .032*grain+.023*fleck;
-    diffuseColor.rgb *= 1.+grain*.124+fleck*.087;
+    roughnessFactor += .027*grain+.013*fleck;
+    diffuseColor.rgb *= 1.+grain*.095+fleck*.045;
     ${
       wall
         ? `
@@ -70,14 +72,20 @@ function metal(color: number, roughness: number, wall = false) {
           '#include <lights_physical_fragment>',
           T.ShaderChunk.lights_physical_fragment.replace(
             '+= geometryRoughness',
-            '+= geometryRoughness * .10',
+            wall ? '+= geometryRoughness * .31' : '+= geometryRoughness * .16',
           ),
         )
         .replace(
           '#include <lights_fragment_maps>',
           `
         vec3 refl = reflect(-geometryViewDir,geometryNormal);
-        radiance += reflector(refl, material.roughness);
+        vec3 studio = reflector(refl, material.roughness);
+        ${wall ? `
+          // Rolled steel spreads highlights along the brush direction.
+          studio = studio*.72 + vec3(.136,.14,.148) * (.92+.24*refl.y);
+          studio *= .88+.12*smoothstep(-1.,.62,localP.y);
+        ` : ''}
+        radiance += studio;
       `,
         )
   }
@@ -85,9 +93,9 @@ function metal(color: number, roughness: number, wall = false) {
 }
 export function surfaces() {
   return {
-    steel: metal(0xe6e6e5, 0.25, true),
-    bright: metal(0xf3f3f2, 0.18),
-    satin: metal(0xdededd, 0.315),
+    steel: metal(0xe6e6e5, 0.405, true),
+    bright: metal(0xf3f3f2, 0.235),
+    satin: metal(0xdededd, 0.36),
     champagne: metal(0xffe5aa, 0.29),
     brass: metal(0xeac678, 0.24),
     dark: metal(0x625d51, 0.33),

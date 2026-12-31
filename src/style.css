@@ -175,7 +175,7 @@ p {
   background: #a3090f;
 }
 .cinema {
-  height: calc(100svh + 1320svh);
+  height: calc(100svh + 2250svh);
   position: relative;
 }
 .scene {
@@ -207,13 +207,14 @@ p {
   content: '';
   position: absolute;
   inset: 55% 0 0;
+  transform: translateY(var(--floor-shift, 0%));
   background: linear-gradient(176deg, transparent 12%, #c4ccd32b 52%, #f2f4f5c9 91%);
   filter: blur(16px);
 }
 .hero-title,
 .ending {
   position: absolute;
-  top: max(calc(var(--head) + 1.8svh), 13.3svh);
+  top: max(calc(var(--head) + 0.8svh), 12.3svh);
   width: 100%;
   text-align: center;
   font-size: min(10.45vw, 16.7svh);
@@ -258,13 +259,15 @@ p {
 }
 .shadow {
   position: absolute;
-  top: 87%;
+  top: 94%;
   left: 50%;
   transform: translate(-50%, -50%);
   width: min(48svh, 58vw);
-  height: 6.2svh;
+  height: 7.6svh;
   opacity: 0.84;
-  background: radial-gradient(ellipse closest-side, #32353c51 0%, #515a6433 40%, transparent 100%);
+  background: radial-gradient(ellipse closest-side, #343a434a, #515a6426 46%, transparent);
+  box-shadow: 1.6svh 0.5svh 3svh -1.5svh #38435224;
+  border-radius: 50%;
   filter: blur(7px);
 }
 .second,
@@ -451,7 +454,7 @@ p {
     --pad: 5vw;
   }
   .cinema {
-    height: 930svh;
+    height: calc(100svh + 1440svh);
   }
   .hero-title,
   .ending {
@@ -516,7 +519,7 @@ p {
     margin-top: 2svh;
   }
   .shadow {
-    top: 82%;
+    top: 84%;
   }
   .film-controls {
     bottom: 2.3svh;

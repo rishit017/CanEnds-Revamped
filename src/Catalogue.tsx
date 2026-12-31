@@ -3,6 +3,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, ChevronRight, Search, X } from 'lu
 import records from './catalogue.json'
 import { families, byId, productPath, type Family } from './products'
 import { ContactStrip } from './Shell'
+import { FamilyFilm } from './FamilyFilm'
 type Record = (typeof records)[number]
 const to = (r: Record) => productPath(byId(r.family)!) + '/' + r.id
 const typesOf = (f: Family) =>
@@ -197,22 +198,29 @@ export function FamilyPage({ f }: { f: Family }) {
   }, [])
   return (
     <>
-      <section className="family-intro section">
-        <div>
-          <Crumbs f={f} />
-          <h1>
-            {f.name}
-            <em>.</em>
-          </h1>
-          <p>{f.summary}</p>
-          <a className="action" href={'#' + slug(groups[0])}>
-            {items.length ? 'Browse sizes' : 'Product details'} <ArrowDown />
-          </a>
-        </div>
-        <figure>
-          <img src={'/models/' + f.id + '.webp'} alt={f.name + ' illustration'} width="900" height="800" />
-        </figure>
-      </section>
+      <FamilyFilm
+        family={f}
+        groups={groups}
+        links={groups.map((g) => '#' + slug(g))}
+        hasSizes={!!items.length}
+      >
+        <section className="family-intro section">
+          <div>
+            <Crumbs f={f} />
+            <h1>
+              {f.name}
+              <em>.</em>
+            </h1>
+            <p>{f.summary}</p>
+            <a className="action" href={'#' + slug(groups[0])}>
+              {items.length ? 'Browse sizes' : 'Product details'} <ArrowDown />
+            </a>
+          </div>
+          <figure>
+            <img src={'/models/' + f.id + '.webp'} alt={f.name + ' illustration'} width="900" height="800" />
+          </figure>
+        </section>
+      </FamilyFilm>
       <section className="family-body section">
         <aside>
           <div className="micro">
