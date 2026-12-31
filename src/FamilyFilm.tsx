@@ -1,6 +1,7 @@
 import { useEffect, useRef, type ReactNode } from 'react'
 import { ArrowDown, ArrowUpRight } from 'lucide-react'
 import type { Family } from './products'
+import { familySides } from './film/showcase'
 import './family-film.css'
 
 const descriptions: Record<string, string[]> = {
@@ -69,14 +70,16 @@ export function FamilyFilm({ family: f, groups, links, hasSizes, children }: Pro
       style={
         {
           '--ff-count': notes.length,
-          '--ff-length': f.id === 'general' ? '175svh' : multi ? '128svh' : '72svh',
+          '--ff-length': f.id === 'general' ? '235svh' : multi ? '204svh' : '112svh',
         } as React.CSSProperties
       }
     >
       <div className="ff-stage">
         <div className="ff-poster">{children}</div>
         <div className="ff-live">
+          <div className="range-light" />
           <canvas aria-hidden="true" />
+          <div className="range-veil" />
           <div className="ff-top">
             <div className="trail">
               <a href="/catalogue">Catalogue</a> / <a href={'/' + f.category.toLowerCase()}>{f.category}</a>
@@ -94,7 +97,7 @@ export function FamilyFilm({ family: f, groups, links, hasSizes, children }: Pro
           {notes.map((description, i) => {
             const Title = multi ? 'h2' : 'h1'
             return (
-              <div className={'ff-copy ' + (i % 2 ? 'ff-right' : '')} key={groups[i]}>
+              <div className={'ff-copy ' + (familySides[i] < 0 ? 'ff-right' : '')} key={groups[i]}>
                 <div className="micro">
                   <i />
                   {multi ? '0' + (i + 1) + ' / 0' + notes.length : f.category}

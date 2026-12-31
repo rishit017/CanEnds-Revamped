@@ -226,9 +226,6 @@ footer a:hover,
   height: auto;
   transition: transform 0.64s cubic-bezier(0.2, 0.75, 0.32, 1);
 }
-.models a:hover img {
-  transform: scale(1.065) translateY(-2%);
-}
 .models figure span {
   position: absolute;
   top: 7%;
@@ -804,27 +801,103 @@ td:nth-child(even) {
         scale: 1;
       }
     }
-    .subtype h2,
-    .subtype .published,
-    .models figure img,
-    .essay h2 {
-      animation: arrive linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 70%;
-    }
-    @keyframes arrive {
-      from {
-        translate: 0 28px;
-        opacity: 0.32;
-      }
-      to {
-        translate: 0;
-        opacity: 1;
-      }
-    }
   }
 }
 @media (prefers-reduced-motion: no-preference) {
+  main > .section {
+    --rise: 12px;
+    --entrance: 460ms;
+    --stagger: 44ms;
+    --settle: cubic-bezier(0.22, 0.68, 0.3, 1);
+  }
+  .reveal-once {
+    animation: section-arrive var(--entrance) var(--settle) backwards;
+    animation-delay: calc(var(--reveal-step, 0) * var(--stagger));
+  }
+  .reveal-once:focus-within {
+    opacity: 1 !important;
+    translate: none !important;
+  }
+  @keyframes section-arrive {
+    from {
+      opacity: 0.18;
+      translate: 0 var(--rise);
+    }
+  }
+  :is(.tabs, .essay).reveal-once {
+    position: relative;
+    animation: none;
+  }
+  :is(.tabs, .essay).reveal-once::before {
+    content: '';
+    position: absolute;
+    inset: -1px 0 auto;
+    height: 1px;
+    pointer-events: none;
+    opacity: 0;
+    transform-origin: left;
+    animation: draw-line var(--entrance) var(--settle);
+  }
+  .tabs.reveal-once::before {
+    inset: auto 0 -1px;
+  }
+  @keyframes draw-line {
+    from {
+      transform: scaleX(0);
+      opacity: 1;
+      background-color: #828a93;
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+  @media (max-width: 900px), (pointer: coarse) {
+    main > .section {
+      --rise: 6px;
+      --entrance: 360ms;
+      --stagger: 28ms;
+    }
+  }
+  main > .section :is(a, button),
+  footer a {
+    transition:
+      color 220ms,
+      background-color 220ms,
+      border-color 220ms,
+      box-shadow 260ms,
+      translate 260ms;
+  }
+  main > .section :is(.inline-link, .models a, .docs a, .row-action) svg,
+  main > .section .row-action,
+  footer a svg {
+    transition: translate 260ms var(--settle, ease-out), color 220ms;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .models img,
+    .models figure::after {
+      transition: transform 400ms var(--settle), opacity 400ms;
+    }
+    .models a:is(:hover, :focus-visible) img {
+      transform: translateY(-6px);
+    }
+    .models a:is(:hover, :focus-visible) figure::after {
+      transform: scaleX(1.1) scaleY(0.88);
+      opacity: 0.68;
+    }
+    main > .section :is(.inline-link, .models a, .docs a):is(:hover, :focus-visible) svg {
+      translate: 3px -3px;
+    }
+    .rows a:hover .row-action svg {
+      translate: 3px 0;
+    }
+    main > .section .action:hover {
+      translate: 0 -2px;
+      box-shadow: 0 6px 14px #222a361a;
+    }
+    footer a[href='#top']:hover svg {
+      translate: 0 -3px;
+    }
+  }
   .sub-preview img {
     animation: focus-in 0.36s ease-out both;
   }
@@ -864,20 +937,39 @@ td:nth-child(even) {
   }
 }
 @media (max-width: 900px) {
+  .full-label {
+    display: none;
+  }
+  .short-label {
+    display: inline;
+  }
+  .site-header {
+    gap: 8px;
+    padding-inline: max(var(--pad), env(safe-area-inset-left)) max(var(--pad), env(safe-area-inset-right));
+  }
+  .site-header > a:first-child {
+    flex: none;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .site-header .logo {
+    width: clamp(96px, 31vw, 124px);
+  }
   .hamburger {
     display: grid;
     place-items: center;
-    width: 42px;
+    flex: 0 0 44px;
     height: 44px;
     margin-right: -7px;
   }
   .site-header .action {
     margin-left: auto;
-    margin-right: 13px;
-    gap: 8px;
-    font-size: 12px;
-    padding: 9px 15px;
-    min-height: 38px;
+    white-space: nowrap;
+    gap: 6px;
+    font-size: 13px;
+    padding: 8px 15px;
+    min-height: 44px;
   }
   .site-header .action svg {
     width: 15px;
@@ -888,11 +980,12 @@ td:nth-child(even) {
     left: 0;
     right: 0;
     top: 100%;
-    padding: 12px var(--pad) 32px;
+    padding: 12px var(--pad) calc(24px + env(safe-area-inset-bottom));
     background: #f8f9fa;
     box-shadow: 0 25px 26px #171a2012;
     max-height: calc(100dvh - var(--head));
     overflow: auto;
+    overscroll-behavior: contain;
   }
   .mobile-nav a {
     display: flex;
@@ -1024,6 +1117,10 @@ td:nth-child(even) {
   }
   .filters input {
     font-size: 16px;
+    min-width: 0;
+  }
+  .filters input::placeholder {
+    font-size: 14px;
   }
   .results {
     font-size: 13px;
@@ -1194,19 +1291,38 @@ td:nth-child(even) {
     padding: 22px 17px;
   }
 }
+@media (max-width: 600px) {
+  .filters select {
+    grid-column: 1 / -1;
+    width: 100%;
+    font-size: 16px;
+    padding-block: 11px;
+  }
+  .filters button {
+    min-height: 44px;
+  }
+}
 @media (max-width: 370px) {
   .logo {
     width: 104px;
-  }
-  .site-header .action {
-    margin-right: 4px;
-    font-size: 11px;
-    padding-inline: 12px;
   }
   .row-action {
     font-size: 0;
   }
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 319px) {
+  .site-header .action {
+    padding: 0;
+    width: 44px;
+  }
+  .site-header .action > :not(.compact-inquiry) {
+    display: none;
+  }
+  .site-header .action .compact-inquiry {
+    display: block;
+    width: 19px;
   }
 }

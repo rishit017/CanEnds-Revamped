@@ -7,6 +7,7 @@ export function lightStudio(renderer: T.WebGLRenderer, scene: T.Scene) {
   const key = new T.DirectionalLight(0xfffcf6, 0.46)
   key.position.set(-3, 6, 4)
   scene.add(key)
+  return key
 }
 
 // Local coordinates keep the brushed grain glued to the metal through the entire arc.

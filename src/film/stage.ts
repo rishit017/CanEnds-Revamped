@@ -4,6 +4,7 @@ import { assembly, halfHeight } from './can'
 import { ease, mix, shot, stacked } from './track'
 import { families } from '../products'
 import { displayModel } from './range'
+import { homeSides, illumination, place, rangeBlend, travelLimit } from './showcase'
 
 const axis = new T.Vector3(0, 1, 0)
 const upside = new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 0, 1), Math.PI)
@@ -16,7 +17,7 @@ function disposeGroup(g: T.Group) {
   g.removeFromParent()
 }
 
-export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement) {
+export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement, light: HTMLElement) {
   const gl = new T.WebGLRenderer({
     canvas,
     antialias: true,
@@ -28,7 +29,9 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
   const m = surfaces()
   const pieces = assembly(m)
   const cache = new Map<number, T.Group>()
-  lightStudio(gl, scene)
+  const key = lightStudio(gl, scene)
+  const ids = families.map((f) => f.id)
+  const shadow = { x: 0, strength: 0 }
   scene.add(...pieces)
   const context = behind.getContext('2d', { alpha: true })!
   let ratio = 1,
@@ -72,7 +75,11 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
     const originY =
       height *
       (portrait
-        ? mix(-0.073, 0.049, start) - 0.066 * spread - 0.122 * ease(17, 18, t) + 0.18 * max + 0.055 * (weights[0] - weights[2])
+        ? mix(-0.073, 0.049, start) -
+          0.066 * spread -
+          0.122 * ease(17, 18, t) +
+          0.18 * max +
+          0.055 * (weights[0] - weights[2])
         : y - 0.022 * hero + 0.145 * weights[0] - 0.09 * weights[2])
     const focusX = (portrait ? 0.085 * endFocus : 0.234) * width
     const focusY = portrait ? 0.158 * height : -0.018 * height
@@ -111,6 +118,9 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
         cache.delete(i)
       }
     }
+    const blend = rangeBlend(t)
+    illumination(light, key, ids, t - 6, blend)
+    shadow.x = shadow.strength = 0
     // A half resolution back plate is needed only during selective focus.
     const blur = ease(0.57, 0.98, max)
     if (blur > 0 && alpha > 0) {
@@ -133,46 +143,66 @@ export function createStage(canvas: HTMLCanvasElement, behind: HTMLCanvasElement
         scene.add(obj)
       }
       const obj = cache.get(i)!
-      obj.visible = Math.abs(d) < 0.9
+      obj.visible = Math.abs(d) < (blend === 1 ? travelLimit : 0.9)
       if (!obj.visible) continue
-      const away = ease(0.13, 0.87, Math.abs(d))
-      const side = i % 2 ? 1 : -1
-      const lid = i < 12
-      const sign = Math.sign(d)
-      const z = 2.65 - away * 6
-      const scale = 1 - z / distance
-      const centre = portrait ? 0 : 0.239 * side
-      // The products share the screen at the midpoint, then clear the copy column.
-      const sweep = ease(0.42, 0.8, Math.abs(d))
-      const travel = portrait
-        ? 0.52 * away + 0.83 * sweep
-        : 0.69 * sweep - 0.095 * Math.sin(away * Math.PI)
-      obj.position.set(
-        (centre + travel * side) * width * scale,
-        ((portrait ? 0.158 : -0.023) +
-          sign * away * (portrait ? 0.086 : 0.235) +
-          0.016 * Math.sin(away * Math.PI)) *
-          height *
-          scale,
-        z,
-      )
       const factor = portrait
         ? Math.min(i === 16 ? 0.48 : 0.565, ratio * 1.17)
         : Math.min(i === 16 ? 0.92 : 1, ratio * 0.68)
-      obj.scale.setScalar(
-        height * scale * (lid ? 0.295 : 0.191) * factor * (1 - (portrait ? 0.69 : 0.47) * away),
-      )
-      obj.rotation.set(
-        (lid ? 1.02 : 0.46) + 0.14 * Math.sin(i) + sign * away * 0.94,
-        (lid ? -0.48 : 0.23) * side + sign * away * 1.77 + d * 0.19,
-        side * (-0.24 + sign * away * 0.56) + d * 0.064,
-        'ZXY',
-      )
+      const lid = i < 12
+      // Retain the original entry and exit at both construction handoffs.
+      if (blend < 1) {
+        const away = ease(0.13, 0.87, Math.abs(d))
+        const side = i % 2 ? 1 : -1
+        const sign = Math.sign(d)
+        const z = 2.65 - away * 6
+        const scale = 1 - z / distance
+        const centre = portrait ? 0 : 0.239 * side
+        // The products share the screen at the midpoint, then clear the copy column.
+        const sweep = ease(0.42, 0.8, Math.abs(d))
+        const travel = portrait ? 0.52 * away + 0.83 * sweep : 0.69 * sweep - 0.095 * Math.sin(away * Math.PI)
+        obj.position.set(
+          (centre + travel * side) * width * scale,
+          ((portrait ? 0.158 : -0.023) +
+            sign * away * (portrait ? 0.086 : 0.235) +
+            0.016 * Math.sin(away * Math.PI)) *
+            height *
+            scale,
+          z,
+        )
+        obj.scale.setScalar(
+          height * scale * (lid ? 0.295 : 0.191) * factor * (1 - (portrait ? 0.69 : 0.47) * away),
+        )
+        obj.rotation.set(
+          (lid ? 1.02 : 0.46) + 0.14 * Math.sin(i) + sign * away * 0.94,
+          (lid ? -0.48 : 0.23) * side + sign * away * 1.77 + d * 0.19,
+          side * (-0.24 + sign * away * 0.56) + d * 0.064,
+          'ZXY',
+        )
+      }
+      if (blend > 0) {
+        const pose = place(
+          obj,
+          ids[i - 6],
+          d,
+          homeSides[i - 6],
+          ratio,
+          portrait,
+          distance,
+          factor * (lid ? 0.282 : i === 15 ? 0.212 : !portrait && (i === 13 || i === 14) ? 0.166 : 0.19),
+          false,
+          false,
+          0,
+          blend,
+        )
+        shadow.x += pose.x * pose.weight
+        shadow.strength += pose.weight * (1 - pose.close)
+      }
     }
     gl.render(scene, camera)
   }
   size()
   return {
+    shadow,
     paint,
     size,
     dispose() {

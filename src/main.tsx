@@ -2,6 +2,7 @@ import { createRoot } from 'react-dom/client'
 import { lazy, Suspense } from 'react'
 import { Header, Footer, Range, ContactStrip } from './Shell'
 import { byId } from './products'
+import { watchSections } from './reveals'
 import './style.css'
 import './pages.css'
 const Cinema = lazy(() => import('./Cinema').then((m) => ({ default: m.Cinema })))
@@ -60,7 +61,7 @@ if (!home)
 createRoot(document.getElementById('root')!).render(
   <div id="top">
     <Header home={home} />
-    <main id="main" className={home ? 'home' : 'page'}>
+    <main id="main" className={home ? 'home' : 'page'} ref={watchSections}>
       {home ? (
         <>
           <Suspense

@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { ArrowDown, ArrowUpRight, LayoutGrid } from 'lucide-react'
 import { families, parts, productPath } from './products'
 import { chapters, ease, last, pulse, stacked } from './film/track'
+import { copyAlpha, extra, homeSides, rangeTime, scrollUnit, rangeBlend } from './film/showcase'
 
 gsap.registerPlugin(ScrollTrigger)
 const cues = [
@@ -71,7 +72,7 @@ export function Cinema() {
     const progress = { t: 0 }
     let lastTime = -1
     function paint(force = false) {
-      const t = pacedCue(progress.t)
+      const t = pacedCue(rangeTime(progress.t))
       if (!stage || (!force && lastTime === t)) return
       lastTime = t
       const portrait = stacked(scene.clientWidth, scene.clientHeight)
@@ -104,7 +105,10 @@ export function Cinema() {
       set(explode, pulse(t, 2.02, 0.43, 0.15))
       copy.forEach((node, i) => {
         const c = i + 3
-        const opacity = pulse(t, c, portrait && c < 6 ? 0.31 : 0.393, 0.16)
+        const opacity =
+          c >= 6 && t > 5.99 && t < 16.08
+            ? copyAlpha(t - c)
+            : pulse(t, c, portrait && c < 6 ? 0.31 : 0.393, 0.16)
         set(node, opacity, 'translateY(' + (c - t) * 38 + 'px)')
         node.inert = opacity < 0.28
       })
@@ -114,14 +118,23 @@ export function Cinema() {
       const transition = ease(1.1, 1.85, t) - ease(16.94, 17.9, t)
       const focus = ease(2.23, 2.93, t) - ease(16.3, 17, t)
       const side = t < 5.5 ? pulse(t, 3) + pulse(t, 5) - pulse(t, 4) : Math.cos((t - 5) * Math.PI)
-      const x = portrait ? 0 : side * focus * 22
+      const blend = rangeBlend(t)
+      const x = portrait ? 0 : side * focus * 22 * (1 - blend) + stage.shadow.x * 100 * blend
       const y = portrait ? 84 - 7 * floating - 24 * focus : 94 - 16 * floating + 11 * transition - 5 * focus
       shade.style.left = 50 + x + '%'
       shade.style.top = y + '%'
       shade.style.transform = 'translate(-50%,-50%) scale(' + (1 + transition * 0.44 - focus * 0.43) + ')'
-      shade.style.opacity = String(0.84 - 0.28 * floating - 0.17 * focus)
+      shade.style.opacity = String(
+        (0.84 - 0.28 * floating - 0.17 * focus) * (1 - blend + blend * stage.shadow.strength),
+      )
       surface.style.transform =
-        'translate3d(' + -x * 0.095 + '%,' + -4 * floating + '%,0) scale(' + (1 + 0.075 * floating + 0.05 * transition) + ')'
+        'translate3d(' +
+        -x * 0.095 +
+        '%,' +
+        -4 * floating +
+        '%,0) scale(' +
+        (1 + 0.075 * floating + 0.05 * transition) +
+        ')'
       surface.style.setProperty('--floor-shift', 6 * transition - 3 * focus + '%')
       nav.forEach((n, i) => {
         const on = t >= chapters[i][1] - 0.38 && (!chapters[i + 1] || t < chapters[i + 1][1] - 0.38)
@@ -137,9 +150,9 @@ export function Cinema() {
     import('./film/stage')
       .then(({ createStage }) => {
         if (cancelled) return
-        stage = createStage(front, back)
+        stage = createStage(front, back, find('.range-light'))
         const tween = gsap.to(progress, {
-          t: last,
+          t: last + extra,
           ease: 'none',
           duration: last,
           paused: true,
@@ -162,7 +175,7 @@ export function Cinema() {
           const target =
             t > last
               ? trigger.end + scene.clientHeight
-              : trigger.start + ((trigger.end - trigger.start) * t) / last
+              : trigger.start + ((trigger.end - trigger.start) * scrollUnit(t)) / (last + extra)
           window.scrollTo({ top: target, behavior: 'smooth' })
         }
         paint(true)
@@ -185,6 +198,7 @@ export function Cinema() {
     <div className={'cinema' + (fallback ? ' simple' : '')} ref={wrap}>
       <section key={String(fallback)} aria-label="Can Ends product presentation" className="scene">
         <div className="sweep" />
+        <div className="range-light" />
         <div className="shadow" />
         <h1 aria-label="Freshness Sealed." className="hero-title">
           <Letters text="Freshness Sealed." />
@@ -204,6 +218,7 @@ export function Cinema() {
           role="img"
           aria-label="Three-piece metal can with a ring-pull top, ribbed body and separate bottom end. The presentation continues with lid and can families."
         />
+        <div className="range-veil" />
         {!fallback && (
           <>
             <h2 className="hero-title second" aria-label="Three-piece can.">
@@ -215,7 +230,10 @@ export function Cinema() {
             </div>
             <div className="exploded micro">Three-piece construction</div>
             {cues.map((item, i) => (
-              <div className={'story-copy ' + (i % 2 ? 'right' : 'left')} key={item.name}>
+              <div
+                className={'story-copy ' + ((i < 3 ? i % 2 : homeSides[i - 3] < 0) ? 'right' : 'left')}
+                key={item.name}
+              >
                 <div className="micro">
                   <i />
                   {item.caption}
@@ -266,10 +284,13 @@ export function Cinema() {
             <span>
               <ArrowDown size={19} />
             </span>
-            {fallback ? 'View products' : 'Scroll to explore'}
+            <span className="full-label">{fallback ? 'View products' : 'Scroll to explore'}</span>
+            <span className="short-label">{fallback ? 'Products' : 'Scroll'}</span>
           </button>
           <a className="browse" href="/catalogue">
-            <LayoutGrid size={17} strokeWidth={1.7} /> Product catalogue
+            <LayoutGrid size={17} strokeWidth={1.7} />
+            <span className="full-label">Product catalogue</span>
+            <span className="short-label">Catalogue</span>
           </a>
         </div>
         <div className="progress" />

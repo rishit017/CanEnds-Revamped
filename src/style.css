@@ -175,7 +175,7 @@ p {
   background: #a3090f;
 }
 .cinema {
-  height: calc(100svh + 2250svh);
+  height: calc(100svh + 24 * 125svh);
   position: relative;
 }
 .scene {
@@ -185,6 +185,31 @@ p {
   isolation: isolate;
   overflow: hidden;
   background: #eaedef;
+}
+.range-veil {
+  position: absolute;
+  inset: 0;
+  opacity: var(--range-veil, 0);
+  background: linear-gradient(
+    to bottom,
+    #f2f5f8fa,
+    #f2f5f8bd 8%,
+    transparent 20%,
+    transparent 80%,
+    #edf1f5cc 95%,
+    #edf1f5fa
+  );
+  pointer-events: none;
+}
+.range-light {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    radial-gradient(ellipse at var(--source) 42%, transparent 12%, rgb(44 59 76 / var(--slate)) 87%),
+    linear-gradient(115deg, transparent 8%, rgb(246 225 188 / var(--warm)) var(--source), transparent 96%),
+    radial-gradient(ellipse at var(--source) 40%, #fff 8%, #dde4eaba 75%, #c5cfd9b5);
 }
 .sweep {
   position: absolute;
@@ -404,7 +429,11 @@ p {
   letter-spacing: inherit;
   min-height: 44px;
 }
-.scroll-down span {
+.short-label,
+.compact-inquiry {
+  display: none;
+}
+.scroll-down > span:first-child {
   display: grid;
   place-content: center;
   border-radius: 50%;
@@ -413,7 +442,7 @@ p {
   border: 1px solid #a2a6a9;
   transition: 0.3s;
 }
-.scroll-down:hover span {
+.scroll-down:hover > span:first-child {
   transform: translateY(3px);
   border-color: currentColor;
 }
@@ -454,7 +483,7 @@ p {
     --pad: 5vw;
   }
   .cinema {
-    height: calc(100svh + 1440svh);
+    height: calc(100svh + 24 * 80svh);
   }
   .hero-title,
   .ending {
@@ -528,7 +557,7 @@ p {
   .film-controls > * {
     gap: 7px;
   }
-  .scroll-down span {
+  .scroll-down > span:first-child {
     width: 35px;
     height: 35px;
   }
@@ -585,7 +614,7 @@ p {
     bottom: 1svh;
     font-size: 12px;
   }
-  .scroll-down span {
+  .scroll-down > span:first-child {
     width: 32px;
     height: 32px;
   }
@@ -594,6 +623,102 @@ p {
     font-size: 12px;
     min-height: 36px;
     padding: 9px 16px;
+  }
+}
+/* Keep the full tap row clear even during the copy's vertical entrance. */
+@media (max-width: 900px) {
+  .scene {
+    --control-inset: max(6px, 1.4svh, env(safe-area-inset-bottom));
+    --copy-limit: calc(var(--control-inset) + 44px + 18px);
+  }
+  .film-controls {
+    bottom: var(--control-inset);
+    left: max(var(--pad), env(safe-area-inset-left));
+    right: max(var(--pad), env(safe-area-inset-right));
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .film-controls > * {
+    gap: 7px;
+    height: 44px;
+  }
+  .scroll-down > span:first-child {
+    width: 32px;
+    height: 32px;
+  }
+  .story-copy {
+    display: grid;
+    grid-template-rows: auto auto minmax(0, auto) auto;
+    justify-items: start;
+    max-height: calc(100% - var(--head) - var(--copy-limit) - 12px);
+    top: calc(var(--head) + 12px);
+    bottom: var(--copy-limit);
+    height: max-content;
+    margin-block: auto;
+    translate: none;
+  }
+  .story-copy p {
+    overflow: auto;
+    margin-block: 0;
+  }
+  .story-copy .action {
+    min-height: 44px;
+    padding: 7px 15px;
+  }
+}
+@media (max-width: 900px) and (max-aspect-ratio: 104/100), (max-width: 699px) and (min-height: 501px) {
+  .story-copy {
+    /* Prefer the original top edge. Longer copy grows upward from the control row. */
+    top: auto;
+    margin: 0;
+    translate: 0 min(0px, calc(100% + var(--copy-limit) - 45svh));
+    justify-items: center;
+  }
+  .story-copy.left,
+  .story-copy.right {
+    left: 5%;
+    width: 90%;
+  }
+  .story-copy h2 {
+    margin: 0.22em 0;
+  }
+  .story-copy .action {
+    margin-top: clamp(6px, 1.4svh, 14px);
+  }
+}
+@media (max-width: 900px) and (max-height: 600px) {
+  .story-copy .micro {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+  .story-copy {
+    grid-template-rows: auto minmax(0, auto) auto;
+  }
+  .story-copy p {
+    line-height: 1.32;
+  }
+  .story-copy h2 {
+    margin: 0 0 6px;
+  }
+  .story-copy .action {
+    margin-top: 6px;
+  }
+}
+@media (max-width: 900px) and (min-aspect-ratio: 105/100) and (max-height: 500px) {
+  .story-copy {
+    width: 42%;
+  }
+  .story-copy.left {
+    left: 5%;
+  }
+  .story-copy.right {
+    right: 6%;
+  }
+  .story-copy h2 {
+    font-size: min(4vw, 7.5svh);
+  }
+  .story-copy p {
+    font-size: 12px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

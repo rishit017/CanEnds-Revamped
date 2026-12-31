@@ -4,7 +4,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { assembly, end, halfHeight, part, pullTab, turn } from './can'
 import { displayModel } from './range'
 import { lightStudio, surfaces, type Paint } from './studio'
-import { ease, mix } from './track'
+import { ease } from './track'
+import { copyAlpha, familySides, illumination, place, travelLimit, viewId } from './showcase'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -163,7 +164,9 @@ export function startFamily(root: HTMLElement, id: string, isLid: boolean) {
   const scene = new T.Scene(),
     camera = new T.PerspectiveCamera(24, 1, 0.1, 60),
     m = surfaces()
-  lightStudio(gl, scene)
+  const key = lightStudio(gl, scene)
+  const layer = stage.querySelector<HTMLElement>('.range-light')!
+  const ids = copy.map((_, i) => viewId(id, i))
   const models = copy.map((_, i) => {
     const rig = new T.Group()
     const can = id === 'general' ? construction(m, i === 1) : null
@@ -180,53 +183,46 @@ export function startFamily(root: HTMLElement, id: string, isLid: boolean) {
     const progress = t / copy.length
     stage.style.setProperty('--ff-progress', String(progress))
     stage.dataset.cue = t.toFixed(4)
-    stage.style.setProperty('--ff-shadow', '0')
+    illumination(layer, key, ids, t - 0.5)
+    let shadowX = 0,
+      strength = 0
     camera.position.z = 12
     models.forEach(({ rig, can }, i) => {
       const local = t - i,
-        side = i % 2 ? -1 : 1
+        side = familySides[i]
       const enter = i === 0 ? 0 : 1 - ease(-0.31, 0.31, local)
       const leave = i === copy.length - 1 ? 0 : ease(0.69, 1.31, local)
-      const fade = i === 0 ? 1 : ease(0.065, 0.29, local)
-      const alpha = fade * (i === copy.length - 1 ? 1 : 1 - ease(0.71, 0.935, local))
+      const alpha = copyAlpha(local - 0.5, i === 0, i === copy.length - 1)
       const text = copy[i]
       text.style.opacity = String(alpha)
       text.inert = alpha < 0.4
       text.style.visibility = alpha ? 'visible' : 'hidden'
       text.style.transform = 'translateY(' + (enter - leave) * 32 + 'px)'
-      const away = enter + leave,
-        direction = leave - enter
-      rig.visible = away < 1
+      rig.visible = Math.abs(local - 0.5) < travelLimit
       if (!rig.visible) return
-      const arc = Math.sin(away * Math.PI)
-      const u = ease(0.02, 0.98, local)
       const gap = can ? ease(0.08, 0.4, local) * (1 - ease(0.6, 0.92, local)) : 0
       can?.pose(gap * (i === 0 ? 1.42 : 1.23))
-      const z = 1.3 + 0.48 * Math.sin(u * Math.PI) - 4 * away
-      const height = 2 * (12 - z) * Math.tan(Math.PI / 15)
-      const x = mobile ? 0.57 * away + 0.64 * away ** 3 : 0.237 - 0.066 * arc + 0.81 * away ** 3
-      const y = mobile ? 0.17 + direction * 0.07 + 0.014 * gap : direction * 0.19
-      if (alpha > 0) {
-        stage.style.setProperty('--ff-x', 50 + (mobile ? 0 : side * 23.7) + '%')
-        stage.style.setProperty('--ff-shadow', String(alpha * (mobile ? 0.52 : 0.85)))
-      }
-      rig.position.set(side * x * height * ratio, y * height, z)
       const fit = mobile ? Math.min(0.164, ratio * 0.334) : Math.min(0.307, ratio * 0.194)
       const base = isLid ? 1 : id === 'drink' ? 0.54 : id === 'general' ? (i ? 0.66 : 0.82) : 0.57
-      const push = 1 + 0.057 * Math.sin(u * Math.PI)
       const framing = 1 - (i ? 0.34 : 0.14) * gap
-      rig.scale.setScalar(
-        height * fit * base * push * (1 - 0.46 * away) * framing * (mobile && can ? 0.91 : 1),
+      const pose = place(
+        rig,
+        ids[i],
+        local - 0.5,
+        side,
+        ratio,
+        mobile,
+        12,
+        fit * base * framing * (mobile && can ? 0.84 : 1),
+        i === 0,
+        i === copy.length - 1,
+        gap,
       )
-      const pitch = isLid ? mix(0.82, 1.24, u) : mix(0.36, 0.58, u)
-      const yaw = id === 'easy' && (i === 1 || i === 2) ? -0.1 : -0.34 * side
-      rig.rotation.set(
-        pitch + 0.47 * direction - (i === 1 ? 0.085 * gap : 0),
-        yaw + 0.59 * u + 1.12 * direction,
-        side * (-0.26 + 0.16 * u + 0.43 * direction) - (can ? 0.64 * gap : 0),
-        'ZXY',
-      )
+      shadowX += pose.x * pose.weight
+      strength += pose.weight * (1 - pose.close)
     })
+    stage.style.setProperty('--ff-x', 50 + 100 * shadowX + '%')
+    stage.style.setProperty('--ff-shadow', String(strength * (mobile ? 0.52 : 0.85)))
     gl.render(scene, camera)
   }
   function resize() {

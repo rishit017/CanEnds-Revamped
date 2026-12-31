@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
-import { ArrowUpRight, ArrowUp, ChevronDown, Menu, X, Download, LayoutGrid, ArrowRight } from 'lucide-react'
+import { ArrowUpRight, ArrowUp, ChevronDown, Menu, X, Download, LayoutGrid, ArrowRight, Mail } from 'lucide-react'
 import { families, productPath } from './products'
 
 const company = [
@@ -114,8 +114,11 @@ export function Header({ home }: { home: boolean }) {
           ))}
           {links(info)}
         </nav>
-        <a href="/inquiry" className="action primary">
-          Product inquiry <ArrowUpRight />
+        <a href="/inquiry" className="action primary" aria-label="Product inquiry">
+          <span className="full-label">Product inquiry</span>
+          <span className="short-label">Inquiry</span>
+          <ArrowUpRight />
+          <Mail className="compact-inquiry" aria-hidden="true" />
         </a>
         <button
           className="hamburger"
@@ -127,7 +130,7 @@ export function Header({ home }: { home: boolean }) {
         </button>
         {menu === 'mobile' && (
           <nav className="mobile-nav" aria-label="Mobile">
-            {links([['Product catalogue', '/catalogue'], ...products, ...company, ...info])}
+            {links([['Product catalogue', '/catalogue'], ['Product inquiry', '/inquiry'], ...products, ...company, ...info])}
             <a href="/assets/brochure.pdf" download>
               Brochure <Download size={18} />
             </a>
